@@ -1,0 +1,7 @@
+.venv/
+.venv-ui/
+.vercel/
+__pycache__/
+*.egg-info/
+build/
+dist/

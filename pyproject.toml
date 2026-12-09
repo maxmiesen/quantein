@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantein"
+version = "0.1.0"
+description = "Molecular ground-state energy benchmarks for classical and simulated quantum methods"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2", "scipy>=1.13"]
+
+[project.optional-dependencies]
+chemistry = ["pyscf>=2.8"]
+smiles = ["pyscf>=2.8", "rdkit>=2024.9"]
+pennylane = ["pennylane>=0.42", "openfermion>=1.7"]
+qiskit = ["qiskit>=2", "qiskit-nature>=0.7.2"]
+cudaq = ["cudaq>=0.15", "openfermion>=1.7"]
+ibm = ["qiskit>=2", "qiskit-nature>=0.7.2", "qiskit-ibm-runtime>=0.40"]
+braket = ["qiskit>=2", "qiskit-nature>=0.7.2", "qiskit-braket-provider>=0.25"]
+azure = ["qiskit>=2", "qiskit-nature>=0.7.2", "qdk[azure,qiskit]>=1.34"]
+cuda = ["cupy-cuda12x>=13.6; sys_platform == 'linux'"]
+
+[project.scripts]
+quantein = "quantein.cli:main"
+
+[tool.setuptools]
+packages = ["quantein"]
+
+[tool.setuptools.package-data]
+quantein = ["data/*.json"]
