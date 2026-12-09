@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "mkdir -p dist && cp research_ui/index.html research_ui/styles.css research_ui/app.js research_ui/geometry.js dist/",
+  "buildCommand": "mkdir -p dist && cp research_ui/index.html research_ui/styles.css research_ui/app.js research_ui/geometry.js research_ui/interpretation.js dist/",
   "outputDirectory": "dist",
   "functions": {
     "api/*.py": {

@@ -37,6 +37,17 @@ class BenchmarkTests(unittest.TestCase):
         self.assertFalse(vqe.converged)
         self.assertGreater(vqe.error_vs_fci_hartree, 0)
 
+    def test_hydrogen_presets_compare_the_same_two_bond_lengths(self):
+        short = run_benchmark(PRESETS["h2"])
+        long = run_benchmark(PRESETS["h2-stretched"])
+        comparison = short.bond_stretch
+        self.assertEqual(comparison, long.bond_stretch)
+        self.assertEqual((comparison.shorter_distance_bohr, comparison.longer_distance_bohr), (1.4, 3.0))
+        self.assertAlmostEqual(comparison.energy_increase_hartree, 0.1521191192, places=9)
+        self.assertAlmostEqual(comparison.shorter_hf_gap_hartree, 0.0205616186, places=9)
+        self.assertAlmostEqual(comparison.longer_hf_gap_hartree, 0.0998818243, places=9)
+        self.assertIsNone(run_benchmark(PRESETS["h2-plus"]).bond_stretch)
+
     def test_xyz_accepts_blank_comment_and_validates_count(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "h2.xyz"

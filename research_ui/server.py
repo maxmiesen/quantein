@@ -20,6 +20,7 @@ ASSETS = {
     "/styles.css": ("styles.css", "text/css"),
     "/app.js": ("app.js", "text/javascript"),
     "/geometry.js": ("geometry.js", "text/javascript"),
+    "/interpretation.js": ("interpretation.js", "text/javascript"),
 }
 OPTIONAL_BACKENDS = {
     "pennylane": ("pennylane", "openfermion"),

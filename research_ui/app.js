@@ -1,4 +1,5 @@
 import { describeGeometry, drawGeometry } from "./geometry.js";
+import { interpretResult } from "./interpretation.js";
 
 const byId = (id) => document.getElementById(id);
 const pages = ["molecules", "experiments", "results"];
@@ -249,6 +250,21 @@ function energy(value) {
   return typeof value === "number" ? value.toFixed(8) : "—";
 }
 
+function millihartreeError(value) {
+  if (typeof value !== "number") return "—";
+  const millihartree = 1000 * value;
+  return millihartree > 0 && millihartree < 1e-6 ? millihartree.toExponential(2) : millihartree.toFixed(6);
+}
+
+function renderInterpretation(analysis) {
+  if (!analysis) return "";
+  const paragraphs = [...analysis.summary, ...analysis.simulators.map(({ explanation }) => explanation)];
+  return `<section class="result-interpretation" aria-labelledby="interpretation-title">
+    <h3 id="interpretation-title">What this run tells you</h3>
+    ${paragraphs.map((paragraph) => `<p>${escape(paragraph)}</p>`).join("")}
+  </section>`;
+}
+
 function renderHardware(hardware) {
   if (!hardware) return "";
   return `<section class="result-description cloud-result" aria-label="Cloud measurement">
@@ -270,6 +286,8 @@ function renderResults() {
   }
 
   const report = run.report;
+  const analysis = interpretResult(report.raw);
+  const simulatorAnalysis = new Map(analysis?.simulators.map((row) => [row.backend, row]));
   content.innerHTML = `<section class="panel" aria-labelledby="run-title">
     <div class="panel-header results-head">
       <h2 id="run-title">${escape(run.name)} · ${escape(run.params.settings.basis.toUpperCase())}</h2>
@@ -283,20 +301,27 @@ function renderResults() {
     <dl class="metrics">
       <div class="metric"><dt>Exact reference (Eₕ)</dt><dd>${energy(report.reference_energy)}</dd></div>
       <div class="metric"><dt>Hartree–Fock (Eₕ)</dt><dd>${energy(report.hf_energy)}</dd></div>
-      <div class="metric"><dt>Qubits</dt><dd>${escape(report.qubits ?? "—")}</dd></div>
+      <div class="metric"><dt>Correlation lowering (Eₕ)</dt><dd>${energy(analysis?.hartree_fock_to_fci_lowering_hartree)}</dd></div>
     </dl>
-    ${report.source ? `<p class="result-description">Integrals · ${escape(report.source)} · Exact solver · ${run.params.classical === "cuda" ? "NVIDIA CUDA" : "CPU"}</p>` : ""}
+    ${report.source ? `<p class="result-description">${escape(report.qubits)} simulated qubits · Integrals ${escape(report.source)} · Exact solver ${run.params.classical === "cuda" ? "NVIDIA CUDA" : "CPU"}</p>` : ""}
     <div class="table-scroll" tabindex="0" role="region" aria-label="Simulator results">
       <table>
-        <thead><tr><th scope="col">Simulator</th><th scope="col">Energy (Eₕ)</th><th scope="col">Absolute error (mEₕ)</th><th scope="col">Status</th></tr></thead>
-        <tbody>${report.simulators.map((row) => `<tr>
+        <thead><tr><th scope="col">Simulator</th><th scope="col">Energy (Eₕ)</th><th scope="col">Absolute error (mEₕ)</th><th scope="col">Correlation recovered</th><th scope="col">Energy evaluations</th><th scope="col">Status</th></tr></thead>
+        <tbody>${report.simulators.map((row) => {
+          const metrics = simulatorAnalysis.get(row.backend);
+          const recovery = metrics?.correlation_recovered_percent;
+          return `<tr>
           <th scope="row">${escape(backends[row.backend] || row.backend)}</th>
           <td>${energy(row.energy)}</td>
-          <td>${typeof row.error_hartree === "number" ? (row.error_hartree * 1000).toFixed(6) : "—"}</td>
+          <td>${millihartreeError(row.error_hartree)}</td>
+          <td>${typeof recovery === "number" ? `${recovery.toFixed(2)}%` : "—"}</td>
+          <td>${escape(metrics?.energy_evaluations ?? "—")}</td>
           <td${row.message ? ' class="table-error"' : ""} title="${escape(row.message)}">${escape(row.status)}</td>
-        </tr>`).join("")}</tbody>
+        </tr>`;
+        }).join("")}</tbody>
       </table>
     </div>
+    ${renderInterpretation(analysis)}
     ${renderHardware(report.raw?.hardware)}
   </section>`;
 
@@ -306,7 +331,7 @@ function renderResults() {
     byId("run-history").focus();
   });
   byId("download-run").addEventListener("click", () => {
-    const payload = { molecule: run.name, time: run.time, experiment: run.params, result: report.raw };
+    const payload = { molecule: run.name, time: run.time, experiment: run.params, result: report.raw, analysis };
     const url = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2) + "\n"], { type: "application/json" }));
     const link = document.createElement("a");
     link.href = url;

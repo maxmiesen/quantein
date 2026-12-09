@@ -1,6 +1,6 @@
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass
-from math import isclose, isfinite
+from math import dist, isclose, isfinite
 from time import perf_counter
 
 import numpy as np
@@ -10,7 +10,7 @@ from scipy.optimize import minimize
 from .cloud import HardwareConfig, HardwareResult, measure_on_hardware
 from .electronic_structure import ActiveSpace, prepare_electronic_structure
 from .hamiltonian import determinant_indices, determinant_matrix, excitations, fermionic_hamiltonian, reference_occupation
-from .molecules import Molecule
+from .molecules import PRESETS, Molecule
 from .simulators import BACKENDS, external_objective, numpy_objective
 
 
@@ -28,6 +28,17 @@ class EnergyResult:
 
 
 @dataclass(frozen=True)
+class BondStretchBenchmark:
+    shorter_distance_bohr: float
+    longer_distance_bohr: float
+    shorter_fci_hartree: float
+    longer_fci_hartree: float
+    energy_increase_hartree: float
+    shorter_hf_gap_hartree: float
+    longer_hf_gap_hartree: float
+
+
+@dataclass(frozen=True)
 class BenchmarkResult:
     molecule: Molecule
     integral_source: str
@@ -41,6 +52,7 @@ class BenchmarkResult:
     max_iterations: int
     results: tuple[EnergyResult, ...]
     hardware: HardwareResult | None = None
+    bond_stretch: BondStretchBenchmark | None = None
 
 
 def run_benchmark(
@@ -118,10 +130,30 @@ def run_benchmark(
             hardware, terms, occupied, generators, qubits, best.parameters or (),
             best.backend, best.energy_hartree, exact_energy, on_submit,
         )
+    bond_stretch = None
+    if structure.source == "bundled-sto3g" and molecule in (PRESETS["h2"], PRESETS["h2-stretched"]):
+        bond_stretch = _benchmark_hydrogen_stretch(molecule, exact_energy, structure.hf_energy)
     return BenchmarkResult(
         molecule, structure.source, structure.orbitals, structure.particles,
         structure.frozen_orbitals, qubits, len(states), structure.offset,
-        preparation_seconds, max_iterations, tuple(results), measured,
+        preparation_seconds, max_iterations, tuple(results), measured, bond_stretch,
+    )
+
+
+def _benchmark_hydrogen_stretch(molecule: Molecule, exact: float, hf: float) -> BondStretchBenchmark:
+    short, long = PRESETS["h2"], PRESETS["h2-stretched"]
+    other = long if molecule == short else short
+    structure = prepare_electronic_structure(other, None, "auto")
+    states = determinant_indices(structure.orbitals, structure.particles)
+    matrix = determinant_matrix(fermionic_hamiltonian(structure), states, 2 * structure.orbitals)
+    energies = {molecule.name: (exact, hf - exact)}
+    reference = _lowest_eigenvalue(matrix, "cpu")
+    energies[other.name] = (reference, structure.hf_energy - reference)
+    short_exact, short_gap = energies[short.name]
+    long_exact, long_gap = energies[long.name]
+    return BondStretchBenchmark(
+        dist(short.atoms[0][1:], short.atoms[1][1:]), dist(long.atoms[0][1:], long.atoms[1][1:]),
+        short_exact, long_exact, long_exact - short_exact, short_gap, long_gap,
     )
 
 

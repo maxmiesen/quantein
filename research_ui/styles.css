@@ -146,6 +146,9 @@ fieldset { min-width: 0; border: 0; padding: 0; }
 .metric dt { color: var(--muted); font-size: 12px; }
 .metric dd { font-size: clamp(15px, 2vw, 23px); letter-spacing: -.05em; margin-top: 4px; }
 .result-description { color: var(--muted); padding: 12px 19px; }
+.result-interpretation { display: grid; gap: 8px; border-top: 1px solid var(--border); padding: 16px 19px; }
+.result-interpretation h3 { font-size: 14px; }
+.result-interpretation p { color: var(--muted); max-width: 85ch; }
 .cloud-result { border-top: 1px solid var(--border); overflow-wrap: anywhere; }
 .cloud-result h3 { margin-bottom: 4px; color: var(--text); }
 .table-scroll { overflow-x: auto; }
