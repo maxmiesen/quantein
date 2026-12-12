@@ -1,0 +1,9 @@
+{
+  "name": "quantein",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": " .venv/bin/python -m pytest -q && npm --prefix web run typecheck && npm --prefix web test && npm --prefix web run e2e",
+    "predev": "node scripts/setup.mjs"
+  }
+}

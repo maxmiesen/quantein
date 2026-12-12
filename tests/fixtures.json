@@ -1,0 +1,10 @@
+{
+  "server/data/181L.pdb": "77018feaaa65bb22dea47c784e8c059b0ccc09cd6dc7442b79cce83f3170985f",
+  "server/data/benzene.sdf": "5f62bf4973a53d07db4a768a19d1d922d97b2f3f4d40512402af083b0959e430",
+  "server/data/toluene.sdf": "f47e4539c088df8e7d34126745e793b7a41978c8cb30359f74f28c0df5a357a3",
+  "tests/data/3PTB.pdb": "3e1cee5f1078b86ddac307cb661af1c2e7549775d49ab0469ab6b8bb7b5a0ae8",
+  "tests/data/4W53.pdb": "fcbd6b0f4719320a7d962aae2d3071a4a1f5f80cc4e8e13d1421a1d04c2da2a7",
+  "tests/data/benzamidine.sdf": "7d98a64a2a4bb72b457c95bd3e4055a53287861e88aac2fc764e106dad9b7ce4",
+  "tests/data/l99a.smi": "bbd998077ece8d34bdaa934a07f6e90a195b1ba69a3cd14d1ece846e7d78baa5",
+  "tests/data/labels.json": "1dd3f77389b6f7c0d2d979255da843d26cd9bb1d19d7a96e5693204e7d3b76b7"
+}

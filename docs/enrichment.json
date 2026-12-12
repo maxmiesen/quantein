@@ -1,0 +1,535 @@
+{
+  "adaptive": {
+    "settings": {
+      "pilot": 3,
+      "budget": 6,
+      "compare": 1,
+      "mode": "tranche_min_score",
+      "maxMW": 500,
+      "maxLogP": 5
+    },
+    "params": {
+      "protein": "5d17071e416146bca48e2192ae66ce11",
+      "ligands": [
+        "bae230790dd4474b9c788215064d7561"
+      ],
+      "engines": [
+        "afvs",
+        "rigid"
+      ],
+      "center": [
+        26.911,
+        6.126,
+        4.179
+      ],
+      "size": 12.0,
+      "modes": 2,
+      "seed": 41,
+      "effort": 2,
+      "prep": "meeko"
+    },
+    "library": 12,
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145410/",
+    "environment": {
+      "dependencies": {
+        "rdkit": "2026.9.3",
+        "meeko": "0.8.0",
+        "biopython": "1.86",
+        "posebusters": "0.6.5",
+        "scipy": "1.18.1",
+        "gemmi": "0.7.5",
+        "pandas": "3.1.2",
+        "pyarrow": "24.0.0",
+        "boto3": "1.44.23",
+        "ipython": "9.19.1",
+        "selfies": "2.2.0",
+        "func-timeout": "4.3.5"
+      },
+      "python": "3.12.16",
+      "numpy": "2.5.5",
+      "machine": "arm64",
+      "os": "Darwin 27.2.0",
+      "logicalCPUs": 18,
+      "engineCPUs": 1,
+      "node": "v26.4.0",
+      "gnina_model": null
+    },
+    "eligible": {
+      "invalid": 0,
+      "duplicate": 0,
+      "filtered": 0,
+      "eligible": 12,
+      "tranches": 3
+    },
+    "stages": [
+      {
+        "stage": "AFLP filtering",
+        "seconds": 1.028
+      },
+      {
+        "stage": "ATG selection",
+        "seconds": 0.623
+      }
+    ],
+    "pilot": [
+      "6",
+      "9",
+      "12"
+    ],
+    "primary": [
+      "5",
+      "11",
+      "1"
+    ],
+    "scored": 6,
+    "positives": 6,
+    "hitsAt3": 3,
+    "EF3": 2.0,
+    "failures": 0,
+    "wallSeconds": 28.775,
+    "comparisons": [
+      {
+        "ligand": "1",
+        "a": "afvs",
+        "b": "rigid",
+        "rmsd": 0.8521
+      }
+    ],
+    "rankings": [
+      {
+        "ligand": "1",
+        "name": "ethylbenzene",
+        "score": -6.068,
+        "flags": 0,
+        "sha": "a03282de65e84d400f88ee3c4519ab0957abae36dbf39da6b3a997b92b2f45bb",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "9",
+        "name": "propylbenzene",
+        "score": -6.064,
+        "flags": 0,
+        "sha": "00e2dfb8578e90cfb6eef94b7a49da23b4eda2adfd046981b98a98342a01a27b",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "11",
+        "name": "m-xylene",
+        "score": -5.814,
+        "flags": 0,
+        "sha": "4011b6e6186c8507c93896dbd6602ec136992084797583eb98efbdbe1b8f8eae",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "5",
+        "name": "p-xylene",
+        "score": -5.499,
+        "flags": 0,
+        "sha": "7b5696a4ee8b5b729099c89c2c914ed2746abb974fed0cd6c073c5637a862906",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "6",
+        "name": "pyridine",
+        "score": -4.752,
+        "flags": 0,
+        "sha": "adda367954af5109c972d0ad4e232853620c95c12d2b857a305f997f5fc03c00",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "12",
+        "name": "ethanol",
+        "score": -2.665,
+        "flags": 0,
+        "sha": "105447828040c3d9fec52e3e4158820c3abeac81d25c261a283c1b657c46dad9",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      }
+    ],
+    "records": [
+      {
+        "name": "pyridine",
+        "engine": "afvs",
+        "stage": "Pilot",
+        "tranche": "AB",
+        "cpuSeconds": 4.0151,
+        "peakMiB": 434.4,
+        "seconds": 3.0219
+      },
+      {
+        "name": "propylbenzene",
+        "engine": "afvs",
+        "stage": "Pilot",
+        "tranche": "AC",
+        "cpuSeconds": 4.3127,
+        "peakMiB": 439.5,
+        "seconds": 3.2285
+      },
+      {
+        "name": "ethanol",
+        "engine": "afvs",
+        "stage": "Pilot",
+        "tranche": "AA",
+        "cpuSeconds": 4.0823,
+        "peakMiB": 430.5,
+        "seconds": 3.0583
+      },
+      {
+        "name": "p-xylene",
+        "engine": "afvs",
+        "stage": "Primary",
+        "tranche": "AC",
+        "cpuSeconds": 4.1741,
+        "peakMiB": 437.1,
+        "seconds": 3.1315
+      },
+      {
+        "name": "m-xylene",
+        "engine": "afvs",
+        "stage": "Primary",
+        "tranche": "AC",
+        "cpuSeconds": 4.1823,
+        "peakMiB": 436.6,
+        "seconds": 3.1231
+      },
+      {
+        "name": "ethylbenzene",
+        "engine": "afvs",
+        "stage": "Primary",
+        "tranche": "AC",
+        "cpuSeconds": 4.2908,
+        "peakMiB": 439.0,
+        "seconds": 3.2147
+      },
+      {
+        "name": "ethylbenzene",
+        "engine": "rigid",
+        "stage": "Cross-check",
+        "tranche": "AC",
+        "cpuSeconds": 1.0551,
+        "peakMiB": 153.3,
+        "seconds": 0.9152
+      }
+    ]
+  },
+  "exhaustive": {
+    "settings": {
+      "pilot": 3,
+      "budget": 12,
+      "compare": 0,
+      "mode": "tranche_min_score",
+      "maxMW": 500,
+      "maxLogP": 5
+    },
+    "params": {
+      "protein": "5d17071e416146bca48e2192ae66ce11",
+      "ligands": [
+        "07113a35f6d0443d9283dc7a4c524c9a"
+      ],
+      "engines": [
+        "afvs"
+      ],
+      "center": [
+        26.911,
+        6.126,
+        4.179
+      ],
+      "size": 12.0,
+      "modes": 2,
+      "seed": 41,
+      "effort": 2,
+      "prep": "meeko"
+    },
+    "library": 12,
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145410/",
+    "environment": {
+      "dependencies": {
+        "rdkit": "2026.9.3",
+        "meeko": "0.8.0",
+        "biopython": "1.86",
+        "posebusters": "0.6.5",
+        "scipy": "1.18.1",
+        "gemmi": "0.7.5",
+        "pandas": "3.1.2",
+        "pyarrow": "24.0.0",
+        "boto3": "1.44.23",
+        "ipython": "9.19.1",
+        "selfies": "2.2.0",
+        "func-timeout": "4.3.5"
+      },
+      "python": "3.12.16",
+      "numpy": "2.5.5",
+      "machine": "arm64",
+      "os": "Darwin 27.2.0",
+      "logicalCPUs": 18,
+      "engineCPUs": 1,
+      "node": "v26.4.0",
+      "gnina_model": null
+    },
+    "eligible": {
+      "invalid": 0,
+      "duplicate": 0,
+      "filtered": 0,
+      "eligible": 12,
+      "tranches": 3
+    },
+    "stages": [
+      {
+        "stage": "AFLP filtering",
+        "seconds": 1.028
+      },
+      {
+        "stage": "ATG selection",
+        "seconds": 0.617
+      }
+    ],
+    "pilot": [
+      "6",
+      "9",
+      "12"
+    ],
+    "primary": [
+      "5",
+      "11",
+      "1",
+      "7",
+      "2",
+      "3",
+      "10",
+      "4",
+      "8"
+    ],
+    "scored": 12,
+    "positives": 6,
+    "hitsAt3": 3,
+    "EF3": 2.0,
+    "failures": 0,
+    "wallSeconds": 53.657,
+    "comparisons": [],
+    "rankings": [
+      {
+        "ligand": "7",
+        "name": "indole",
+        "score": -6.749,
+        "flags": 0,
+        "sha": "6194d230dc6139998f17a986b84ced170b67faeade773c6e58cd9628e73ef678",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "3",
+        "name": "toluene",
+        "score": -6.263,
+        "flags": 0,
+        "sha": "9e089d030f1f40a346da4d9540d41ff16cdf03a2cc8261808fa171315c3634fa",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "1",
+        "name": "ethylbenzene",
+        "score": -6.068,
+        "flags": 0,
+        "sha": "a03282de65e84d400f88ee3c4519ab0957abae36dbf39da6b3a997b92b2f45bb",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "9",
+        "name": "propylbenzene",
+        "score": -6.064,
+        "flags": 0,
+        "sha": "00e2dfb8578e90cfb6eef94b7a49da23b4eda2adfd046981b98a98342a01a27b",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "11",
+        "name": "m-xylene",
+        "score": -5.814,
+        "flags": 0,
+        "sha": "4011b6e6186c8507c93896dbd6602ec136992084797583eb98efbdbe1b8f8eae",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "8",
+        "name": "benzyl-alcohol",
+        "score": -5.735,
+        "flags": 0,
+        "sha": "83e01cfe3bd51405f8e761b988478bd18cde1c86157b40398fbae5bcccb7c8d9",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "10",
+        "name": "aniline",
+        "score": -5.666,
+        "flags": 0,
+        "sha": "d6d3f1457d512a6740632b28dd8f9554813ca04e546e82c82c0c51459c7c2b54",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "2",
+        "name": "phenol",
+        "score": -5.644,
+        "flags": 0,
+        "sha": "be30cfff44b97e1dde1eb04f6e29bd81097f45976718c51f1c878fe7b3a77cf3",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "4",
+        "name": "p-cresol",
+        "score": -5.502,
+        "flags": 0,
+        "sha": "f250d051c8fe1eb1fd44eab192ced6ae77be2bbb8107ab5d19cd763d346df389",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "5",
+        "name": "p-xylene",
+        "score": -5.499,
+        "flags": 0,
+        "sha": "7b5696a4ee8b5b729099c89c2c914ed2746abb974fed0cd6c073c5637a862906",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "6",
+        "name": "pyridine",
+        "score": -4.752,
+        "flags": 0,
+        "sha": "adda367954af5109c972d0ad4e232853620c95c12d2b857a305f997f5fc03c00",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      },
+      {
+        "ligand": "12",
+        "name": "ethanol",
+        "score": -2.665,
+        "flags": 0,
+        "sha": "105447828040c3d9fec52e3e4158820c3abeac81d25c261a283c1b657c46dad9",
+        "unit": "kcal/mol",
+        "engine": "afvs"
+      }
+    ],
+    "records": [
+      {
+        "name": "pyridine",
+        "engine": "afvs",
+        "stage": "Pilot",
+        "tranche": "AB",
+        "cpuSeconds": 4.0706,
+        "peakMiB": 435.0,
+        "seconds": 3.0795
+      },
+      {
+        "name": "propylbenzene",
+        "engine": "afvs",
+        "stage": "Pilot",
+        "tranche": "AC",
+        "cpuSeconds": 4.4106,
+        "peakMiB": 439.2,
+        "seconds": 3.2741
+      },
+      {
+        "name": "ethanol",
+        "engine": "afvs",
+        "stage": "Pilot",
+        "tranche": "AA",
+        "cpuSeconds": 4.1209,
+        "peakMiB": 430.0,
+        "seconds": 3.0549
+      },
+      {
+        "name": "p-xylene",
+        "engine": "afvs",
+        "stage": "Primary",
+        "tranche": "AC",
+        "cpuSeconds": 4.2037,
+        "peakMiB": 435.9,
+        "seconds": 3.1591
+      },
+      {
+        "name": "m-xylene",
+        "engine": "afvs",
+        "stage": "Primary",
+        "tranche": "AC",
+        "cpuSeconds": 4.2098,
+        "peakMiB": 437.0,
+        "seconds": 3.1532
+      },
+      {
+        "name": "ethylbenzene",
+        "engine": "afvs",
+        "stage": "Primary",
+        "tranche": "AC",
+        "cpuSeconds": 4.2886,
+        "peakMiB": 436.9,
+        "seconds": 3.1959
+      },
+      {
+        "name": "indole",
+        "engine": "afvs",
+        "stage": "Primary",
+        "tranche": "AC",
+        "cpuSeconds": 4.179,
+        "peakMiB": 443.5,
+        "seconds": 3.1653
+      },
+      {
+        "name": "phenol",
+        "engine": "afvs",
+        "stage": "Primary",
+        "tranche": "AB",
+        "cpuSeconds": 4.238,
+        "peakMiB": 437.6,
+        "seconds": 3.1983
+      },
+      {
+        "name": "toluene",
+        "engine": "afvs",
+        "stage": "Primary",
+        "tranche": "AB",
+        "cpuSeconds": 4.0637,
+        "peakMiB": 436.4,
+        "seconds": 3.011
+      },
+      {
+        "name": "aniline",
+        "engine": "afvs",
+        "stage": "Primary",
+        "tranche": "AB",
+        "cpuSeconds": 4.2611,
+        "peakMiB": 439.6,
+        "seconds": 3.2119
+      },
+      {
+        "name": "p-cresol",
+        "engine": "afvs",
+        "stage": "Primary",
+        "tranche": "AB",
+        "cpuSeconds": 4.3286,
+        "peakMiB": 441.2,
+        "seconds": 3.29
+      },
+      {
+        "name": "benzyl-alcohol",
+        "engine": "afvs",
+        "stage": "Primary",
+        "tranche": "AB",
+        "cpuSeconds": 4.3782,
+        "peakMiB": 439.9,
+        "seconds": 3.316
+      }
+    ]
+  }
+}

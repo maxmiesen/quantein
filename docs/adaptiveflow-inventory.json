@@ -1,0 +1,2016 @@
+{
+  "LP": {
+    "remote": "https://github.com/QuantumAI4Bio/AdaptiveFlow-LP.git",
+    "revision": "b201c28d48fbaec75b6610fe403cfabeaaf6495d",
+    "tag": "v1.0.0",
+    "tree": {
+      ".gitignore": {
+        "blob": "944455d7d73898af82d7687777c938897a83c28e",
+        "bytes": 35,
+        "licenseLines": [],
+        "lines": 5,
+        "mode": "100644",
+        "retained": false
+      },
+      "CODE_OF_CONDUCT.md": {
+        "blob": "d412b08493fd42c0a8e8480c1df6c497902f78b6",
+        "bytes": 3355,
+        "licenseLines": [],
+        "lines": 76,
+        "mode": "100644",
+        "retained": false
+      },
+      "CONTRIBUTING.md": {
+        "blob": "43da9b8e7b93f75cf6bc7414c6155de89d6d9282",
+        "bytes": 3944,
+        "licenseLines": [],
+        "lines": 103,
+        "mode": "100644",
+        "retained": false
+      },
+      "LICENSE": {
+        "blob": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+        "bytes": 18092,
+        "licenseLines": [
+          1,
+          4,
+          7,
+          11,
+          13,
+          15,
+          18,
+          22,
+          39,
+          40,
+          52,
+          54,
+          59
+        ],
+        "lines": 339,
+        "mode": "100644",
+        "retained": true
+      },
+      "README-AWS.md": {
+        "blob": "af3b6ab587fab4800b9e88d771d7055a5db519c7",
+        "bytes": 9953,
+        "licenseLines": [],
+        "lines": 222,
+        "mode": "100644",
+        "retained": true
+      },
+      "README-slurm.md": {
+        "blob": "38f45d04f8cc1a6c0a06e36363e7829e19fe9fec",
+        "bytes": 6273,
+        "licenseLines": [],
+        "lines": 131,
+        "mode": "100644",
+        "retained": true
+      },
+      "README.md": {
+        "blob": "3147b8b6caea26d4a894f6fec5d7cccd9f753d51",
+        "bytes": 1761,
+        "licenseLines": [
+          32,
+          34
+        ],
+        "lines": 42,
+        "mode": "100644",
+        "retained": true
+      },
+      "input-files/README.md": {
+        "blob": "cc21bbe65786651617fee5c87e6ad581a7bfc84d",
+        "bytes": 248,
+        "licenseLines": [],
+        "lines": 2,
+        "mode": "100644",
+        "retained": false
+      },
+      "output-files/README.md": {
+        "blob": "72a0a8be0bb6804224ecc04208ce61dff1607daf",
+        "bytes": 71,
+        "licenseLines": [],
+        "lines": 1,
+        "mode": "100644",
+        "retained": false
+      },
+      "tools/aflp_build_docker.sh": {
+        "blob": "b4eb1ff65b1b81432f9d4369ddeced9b1f7bff13",
+        "bytes": 1650,
+        "licenseLines": [
+          3,
+          8,
+          9,
+          15,
+          17,
+          18,
+          25,
+          27
+        ],
+        "lines": 31,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/aflp_get_details.py": {
+        "blob": "184f858be56d83e9deb1fb6480fc2ef28a38a8ec",
+        "bytes": 8328,
+        "licenseLines": [
+          4,
+          5,
+          10,
+          11,
+          17,
+          19,
+          20
+        ],
+        "lines": 287,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/aflp_get_failed_logs.py": {
+        "blob": "9ae035d99b8c00667dd68db3128051caee05fa81",
+        "bytes": 4127,
+        "licenseLines": [
+          4,
+          5,
+          10,
+          11,
+          17,
+          19,
+          20
+        ],
+        "lines": 136,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/aflp_get_status.py": {
+        "blob": "a317314475384e0adcb253d6e829a87d840912ad",
+        "bytes": 14162,
+        "licenseLines": [
+          4,
+          5,
+          10,
+          11,
+          17,
+          19,
+          20
+        ],
+        "lines": 408,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/aflp_killall.py": {
+        "blob": "908d45b651c2b5ed94f6e7bd61f093e28623c830",
+        "bytes": 2394,
+        "licenseLines": [
+          4,
+          5,
+          10,
+          11,
+          17,
+          19,
+          20
+        ],
+        "lines": 93,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/aflp_prepare_folders.py": {
+        "blob": "ce3d3f219211061b0bcd262a4e88ef95c4148646",
+        "bytes": 11560,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 275,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/aflp_prepare_workunits.py": {
+        "blob": "b44bd9312a4dddf6c67621f795334270443f3c85",
+        "bytes": 7820,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 293,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/aflp_run.py": {
+        "blob": "2c0ba317b1335e8de6a9726257fa4e723ab0ce80",
+        "bytes": 115464,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 3333,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/aflp_submit_jobs.py": {
+        "blob": "4ddcc3e5189ffe7b87358b59fb1ff81e45105157",
+        "bytes": 9852,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 371,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/docker/Dockerfile": {
+        "blob": "81f9ea0f37bad869d898fa34dc31a27db91aaa63",
+        "bytes": 1741,
+        "licenseLines": [
+          1,
+          6,
+          7,
+          13,
+          15,
+          16,
+          21,
+          34
+        ],
+        "lines": 55,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/helper/af/CxCalcAttr.java": {
+        "blob": "5754a5400e56557798ebb9ee161cf9ff6b3977b7",
+        "bytes": 4595,
+        "licenseLines": [],
+        "lines": 179,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/templates/all.ctrl": {
+        "blob": "5512124ff5326e4027be13f56c71eabdd53e10ec",
+        "bytes": 26996,
+        "licenseLines": [],
+        "lines": 682,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/templates/template1.awsbatch.sh": {
+        "blob": "3221cb70c9e301e4fe94e2bec76f06068754e794",
+        "bytes": 1696,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19,
+          38,
+          40
+        ],
+        "lines": 51,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/templates/template1.bash": {
+        "blob": "9c77062f83d579ba26f915dd231297d40678011e",
+        "bytes": 3931,
+        "licenseLines": [
+          3,
+          4,
+          5,
+          10,
+          11,
+          17,
+          19,
+          20,
+          57
+        ],
+        "lines": 95,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/templates/template1.slurm.sh": {
+        "blob": "af3248ed0f45f5a44c449c8b1805c33233a1c400",
+        "bytes": 4140,
+        "licenseLines": [
+          2,
+          3,
+          8,
+          9,
+          15,
+          17,
+          18
+        ],
+        "lines": 115,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/templates/todo.all": {
+        "blob": "1ee3e9b77db4dcbfe9717c317a39016e91fa6a2d",
+        "bytes": 8112,
+        "licenseLines": [],
+        "lines": 676,
+        "mode": "100644",
+        "retained": false
+      }
+    }
+  },
+  "VS": {
+    "remote": "https://github.com/QuantumAI4Bio/AdaptiveFlow-VS.git",
+    "revision": "e1f09e04a1f3026655f38e36bd1edf423b0d61d6",
+    "tag": "v1.0.0",
+    "tree": {
+      ".gitignore": {
+        "blob": "944455d7d73898af82d7687777c938897a83c28e",
+        "bytes": 35,
+        "licenseLines": [],
+        "lines": 5,
+        "mode": "100644",
+        "retained": false
+      },
+      "CODE_OF_CONDUCT.md": {
+        "blob": "d412b08493fd42c0a8e8480c1df6c497902f78b6",
+        "bytes": 3355,
+        "licenseLines": [],
+        "lines": 76,
+        "mode": "100644",
+        "retained": false
+      },
+      "CONTRIBUTING.md": {
+        "blob": "adad453c549ce6aaee494cecd6d205941cfad415",
+        "bytes": 3942,
+        "licenseLines": [],
+        "lines": 103,
+        "mode": "100644",
+        "retained": false
+      },
+      "LICENSE": {
+        "blob": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+        "bytes": 18092,
+        "licenseLines": [
+          1,
+          4,
+          7,
+          11,
+          13,
+          15,
+          18,
+          22,
+          39,
+          40,
+          52,
+          54,
+          59
+        ],
+        "lines": 339,
+        "mode": "100644",
+        "retained": true
+      },
+      "README-AWS.md": {
+        "blob": "7fff789c6226a59ccad557c252bb29f4e1c46dbe",
+        "bytes": 16138,
+        "licenseLines": [],
+        "lines": 377,
+        "mode": "100644",
+        "retained": true
+      },
+      "README-slurm.md": {
+        "blob": "03bdf2b2db561200d483fc0e83a65555e460950f",
+        "bytes": 8811,
+        "licenseLines": [],
+        "lines": 165,
+        "mode": "100644",
+        "retained": true
+      },
+      "README.md": {
+        "blob": "e027ea11fe24b13a15a88fdcb950c0a30fd3e819",
+        "bytes": 1748,
+        "licenseLines": [
+          32,
+          34
+        ],
+        "lines": 41,
+        "mode": "100644",
+        "retained": true
+      },
+      "cfn/00a-create-vpc.sh": {
+        "blob": "8089e85dc9377a77704ebcb3e0c163416f496ed4",
+        "bytes": 610,
+        "licenseLines": [],
+        "lines": 30,
+        "mode": "100755",
+        "retained": false
+      },
+      "cfn/00b-create-vpc-status.sh": {
+        "blob": "05f0fd35cd7a72138ec3344bf6cd72384a2825d7",
+        "bytes": 257,
+        "licenseLines": [],
+        "lines": 11,
+        "mode": "100755",
+        "retained": false
+      },
+      "cfn/01a-create-batchresources.sh": {
+        "blob": "0167d2d9c1ced3d7c9e61e9952c707d3211fd11b",
+        "bytes": 561,
+        "licenseLines": [],
+        "lines": 30,
+        "mode": "100755",
+        "retained": false
+      },
+      "cfn/01b-create-batchresources-status.sh": {
+        "blob": "90d4b1a23eab21963e71db061a9610d7184c5ee6",
+        "bytes": 253,
+        "licenseLines": [],
+        "lines": 11,
+        "mode": "100755",
+        "retained": false
+      },
+      "cfn/02a-create-loginnode.sh": {
+        "blob": "b20418481a3b7ac426f76eb564362a07abe491b9",
+        "bytes": 631,
+        "licenseLines": [],
+        "lines": 30,
+        "mode": "100755",
+        "retained": false
+      },
+      "cfn/02b-create-loginnode-status.sh": {
+        "blob": "b3276b7effff8fc53d8c238b28203a6a07de8506",
+        "bytes": 263,
+        "licenseLines": [],
+        "lines": 11,
+        "mode": "100755",
+        "retained": false
+      },
+      "cfn/09-get-loginnode.sh": {
+        "blob": "0da57d96e1b772ffc11e67eb58e76e19834df206",
+        "bytes": 805,
+        "licenseLines": [],
+        "lines": 26,
+        "mode": "100755",
+        "retained": false
+      },
+      "cfn/10-stop-loginnode.sh": {
+        "blob": "0d2846ebb48c1600c10ccde87ff9b50b79e98d01",
+        "bytes": 682,
+        "licenseLines": [],
+        "lines": 23,
+        "mode": "100755",
+        "retained": false
+      },
+      "cfn/11-start-loginnode.sh": {
+        "blob": "08fe63973d0dbf832450f0341ad2a960694bb53b",
+        "bytes": 683,
+        "licenseLines": [],
+        "lines": 23,
+        "mode": "100755",
+        "retained": false
+      },
+      "cfn/97-delete-loginnode.sh": {
+        "blob": "04e194fe7f700b27febc20e246a856ebbab69b08",
+        "bytes": 217,
+        "licenseLines": [],
+        "lines": 13,
+        "mode": "100755",
+        "retained": false
+      },
+      "cfn/98-delete-vf.sh": {
+        "blob": "d5b96e2201ec2c1e7b67b2c0c73ddf6b274e7d07",
+        "bytes": 374,
+        "licenseLines": [],
+        "lines": 16,
+        "mode": "100755",
+        "retained": false
+      },
+      "cfn/99-delete-vpc.sh": {
+        "blob": "5cde47153fa28cb5edddcd4968d9e50118ca8ee2",
+        "bytes": 211,
+        "licenseLines": [],
+        "lines": 13,
+        "mode": "100755",
+        "retained": false
+      },
+      "cfn/params/eu-west-1/af-loginnode-parameters.json": {
+        "blob": "b9b91dee42ad74676d9175a47fb3f27d410a3c31",
+        "bytes": 428,
+        "licenseLines": [],
+        "lines": 22,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/params/eu-west-1/af-parameters.json": {
+        "blob": "91da39d1806b6197344562fc5f5b7eb461e692f4",
+        "bytes": 818,
+        "licenseLines": [],
+        "lines": 38,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/params/eu-west-1/af-vpc-parameters.json": {
+        "blob": "e555ac46786b1321c2ff9e57d353d4cd28fef599",
+        "bytes": 403,
+        "licenseLines": [],
+        "lines": 23,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/params/us-east-1/af-loginnode-parameters.json": {
+        "blob": "67bb604a11395aa4f59f01a8c7ef366869aa1b1b",
+        "bytes": 418,
+        "licenseLines": [],
+        "lines": 22,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/params/us-east-1/af-parameters.json": {
+        "blob": "b3271f9ff0f32782cd11d13d8eea4dd34144211f",
+        "bytes": 822,
+        "licenseLines": [],
+        "lines": 38,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/params/us-east-1/af-vpc-parameters.json": {
+        "blob": "557eee7fb569eb395571f1c61a63a96be9b98bbd",
+        "bytes": 403,
+        "licenseLines": [],
+        "lines": 23,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/params/us-east-2/af-loginnode-parameters.json": {
+        "blob": "c94ff0c79e52b4391e0d668bc599301cf159fcb2",
+        "bytes": 428,
+        "licenseLines": [],
+        "lines": 22,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/params/us-east-2/af-parameters.json": {
+        "blob": "a7c995ac2b06936f9444a666b16487800180f24d",
+        "bytes": 870,
+        "licenseLines": [],
+        "lines": 38,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/params/us-east-2/af-vpc-parameters.json": {
+        "blob": "dc1ce901bcead107f63f74ffbf2119108529cd24",
+        "bytes": 403,
+        "licenseLines": [],
+        "lines": 23,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/params/us-west-2/af-loginnode-parameters.json": {
+        "blob": "9702433633b8e7f6394e3bdb8a53af3420285394",
+        "bytes": 428,
+        "licenseLines": [],
+        "lines": 22,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/params/us-west-2/af-parameters.json": {
+        "blob": "a36ec3ebe613d9277e34f1e09c0f8773d8c9ad9a",
+        "bytes": 818,
+        "licenseLines": [],
+        "lines": 38,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/params/us-west-2/af-vpc-parameters.json": {
+        "blob": "3153f35f79af421e838700efbe98170d1a75798b",
+        "bytes": 403,
+        "licenseLines": [],
+        "lines": 23,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/yaml/af-loginnode.yaml": {
+        "blob": "10e79bc45c0f332029e87384dae9def9078f0aad",
+        "bytes": 4828,
+        "licenseLines": [],
+        "lines": 165,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/yaml/af.yaml": {
+        "blob": "3f12ddc951a06792ffc09cc4c39896189defe331",
+        "bytes": 10380,
+        "licenseLines": [],
+        "lines": 333,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/yaml/eu-west-1/vpc.yaml": {
+        "blob": "e9f3580ed3e85cf438a6345dc87d82fc106a13e1",
+        "bytes": 7791,
+        "licenseLines": [],
+        "lines": 292,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/yaml/us-east-1/vpc.yaml": {
+        "blob": "a9dc33bcd3fc0cb50d39765f40617595f0b95c2e",
+        "bytes": 11223,
+        "licenseLines": [],
+        "lines": 415,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/yaml/us-east-2/vpc.yaml": {
+        "blob": "5887737fac85806bc5bbb4c07c56cd84bc48676a",
+        "bytes": 7791,
+        "licenseLines": [],
+        "lines": 292,
+        "mode": "100644",
+        "retained": false
+      },
+      "cfn/yaml/us-west-2/vpc.yaml": {
+        "blob": "817c96fd11e2496ff1984d707556c78c8ee72805",
+        "bytes": 8935,
+        "licenseLines": [],
+        "lines": 333,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/.gitbook/assets/Fig1.png": {
+        "blob": "3c28305b4a629b087ead0c48b995cb665f95602e",
+        "bytes": 62240,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/.gitbook/assets/image (1).png": {
+        "blob": "6d14282bdfeb82a7b100a9e5ace3782287915e08",
+        "bytes": 58299,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/.gitbook/assets/image (2).png": {
+        "blob": "c185de9bcdbc2fe5cf75b3cbab44e2201a0af2f7",
+        "bytes": 950868,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/.gitbook/assets/image (3).png": {
+        "blob": "d5c8f17edda0a575069c2b8ceee04cc4ff9d6f7f",
+        "bytes": 268197,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/.gitbook/assets/image (4).png": {
+        "blob": "fc94f0d469f14224598e8715666203b8b492483f",
+        "bytes": 1063415,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/.gitbook/assets/image (5).png": {
+        "blob": "fbc4f65aa352b7a21a61c67b4544ea2e3c611cb4",
+        "bytes": 164454,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/.gitbook/assets/image.png": {
+        "blob": "013eb3407d599d0701f6506c089a349720d24a28",
+        "bytes": 937743,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/README.md": {
+        "blob": "67af91ab863a91e7329c927f32d84c84b8cc86aa",
+        "bytes": 3933,
+        "licenseLines": [],
+        "lines": 45,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/SUMMARY.md": {
+        "blob": "4465972f1bf47fb01c7bd69ecc9c400a0fef48b3",
+        "bytes": 4034,
+        "licenseLines": [],
+        "lines": 78,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aflp/background-and-principles/README.md": {
+        "blob": "00dfbe8aefa3bbf78326bb9ededaafe5b4fac6d7",
+        "bytes": 389,
+        "licenseLines": [],
+        "lines": 7,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aflp/background-and-principles/directory-structure.md": {
+        "blob": "5bfa328d56ffb16ae6aa4fc4538e6b1385bc41d1",
+        "bytes": 630,
+        "licenseLines": [],
+        "lines": 9,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aflp/background-and-principles/input-and-output-databases.md": {
+        "blob": "da22157ef85e4066c771bbf83d9d5ffb39104791",
+        "bytes": 815,
+        "licenseLines": [],
+        "lines": 14,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aflp/features.md": {
+        "blob": "13b3337dbfef875da548ee42c2f9c61b7365a2d4",
+        "bytes": 2034,
+        "licenseLines": [],
+        "lines": 33,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aflp/installation/README.md": {
+        "blob": "440b96c04d74fbeb788deb94e35e6de7b75e5802",
+        "bytes": 618,
+        "licenseLines": [],
+        "lines": 12,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aflp/installation/external-packages.md": {
+        "blob": "ba56be4ba36346c1bc00226b1905a1088977c9fa",
+        "bytes": 4005,
+        "licenseLines": [],
+        "lines": 94,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aflp/installation/prerequisities.md": {
+        "blob": "912932f22a3fccd32ab2bdef00d1a261b1cf9375",
+        "bytes": 639,
+        "licenseLines": [],
+        "lines": 12,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aflp/introduction.md": {
+        "blob": "5c89752c8834700f62f3ffdccf3bb9828d4cd1db",
+        "bytes": 247,
+        "licenseLines": [],
+        "lines": 5,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aflp/troubleshooting.md": {
+        "blob": "73cc92e63f1363148831f66c48b29d21264dd55a",
+        "bytes": 143,
+        "licenseLines": [],
+        "lines": 3,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aflp/using-aflp.md": {
+        "blob": "611ef5e55dab6bcec4fc4f8174652a8565346a8a",
+        "bytes": 491,
+        "licenseLines": [],
+        "lines": 15,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aflp/version-history.md": {
+        "blob": "d618ebe49c0f0f4a673a28443b7877e77aaa37bc",
+        "bytes": 68,
+        "licenseLines": [],
+        "lines": 5,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aftools/installation.md": {
+        "blob": "f574fb89c9b21ba965ae74bafaa367fa7c0bbb47",
+        "bytes": 1529,
+        "licenseLines": [],
+        "lines": 34,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/aftools/introduction.md": {
+        "blob": "4900a1f9d8b9845c5fc455a9eda0990ebed1383b",
+        "bytes": 197,
+        "licenseLines": [],
+        "lines": 3,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/background-and-principles/README.md": {
+        "blob": "20cf091133fdc9dac4df1c3211ae907076ede59c",
+        "bytes": 338,
+        "licenseLines": [],
+        "lines": 6,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/background-and-principles/directory-structure.md": {
+        "blob": "0df4294802e0b92b4fae03a87d1ddbc24f840d26",
+        "bytes": 974,
+        "licenseLines": [],
+        "lines": 21,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/background-and-principles/input-and-output-databases.md": {
+        "blob": "a88d46ac95fa1067ed32c9d8affc91374aa3ca24",
+        "bytes": 1386,
+        "licenseLines": [],
+        "lines": 23,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/features.md": {
+        "blob": "58684961677c58c756123bfabc77d1d76eb6600f",
+        "bytes": 1991,
+        "licenseLines": [],
+        "lines": 28,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/installation/README.md": {
+        "blob": "4026317a86c6bb837560c50310af26357f010d84",
+        "bytes": 16,
+        "licenseLines": [],
+        "lines": 2,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/installation/external-packages.md": {
+        "blob": "1053ed10e08fc046dbe1892a7acfa73fa8ac1f28",
+        "bytes": 2263,
+        "licenseLines": [],
+        "lines": 35,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/introduction.md": {
+        "blob": "1b3eb22a8ef66f33dad5b2ce3e56ae1672cfd7b4",
+        "bytes": 249,
+        "licenseLines": [],
+        "lines": 3,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/troubleshooting.md": {
+        "blob": "6627ff190b2487bc4c4877a09c205da5fff0da8a",
+        "bytes": 126,
+        "licenseLines": [],
+        "lines": 3,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/using-afvs/README.md": {
+        "blob": "443ae1ea35bee44e5cfc92b4a28d699fcac86fd7",
+        "bytes": 626,
+        "licenseLines": [],
+        "lines": 14,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/using-afvs/monitoring-the-workflow.md": {
+        "blob": "115288bfb94e0022c2be663325a77b6d6e9949b9",
+        "bytes": 2397,
+        "licenseLines": [],
+        "lines": 44,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/using-afvs/preparing-the-workflow.md": {
+        "blob": "b3250d3ca184e7f24183ad1da9c216d6e5f3868c",
+        "bytes": 5309,
+        "licenseLines": [],
+        "lines": 63,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/using-afvs/the-completed-workflow.md": {
+        "blob": "f74cb1bb108ce0531d9d4fa1d55d78f8bb83da9a",
+        "bytes": 3775,
+        "licenseLines": [],
+        "lines": 62,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afu/version-history.md": {
+        "blob": "7ed189c851b2e3798ea2e39843ce69b19f22e411",
+        "bytes": 235,
+        "licenseLines": [],
+        "lines": 15,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/background-and-principles/README.md": {
+        "blob": "79a845e53df9d1878fa98bce14c53a0383169e0a",
+        "bytes": 388,
+        "licenseLines": [],
+        "lines": 6,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/background-and-principles/directory-structure.md": {
+        "blob": "dbe4a7591bab3603b00e6eebd640db3655c97c9e",
+        "bytes": 1176,
+        "licenseLines": [],
+        "lines": 21,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/background-and-principles/input-and-output-databases.md": {
+        "blob": "5aa26630d4565614000fa166beed900247a1f127",
+        "bytes": 1263,
+        "licenseLines": [],
+        "lines": 23,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/features.md": {
+        "blob": "26ef39900e52ad70c60defb60560c148c8b65884",
+        "bytes": 1471,
+        "licenseLines": [],
+        "lines": 15,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/installation/README.md": {
+        "blob": "17ca49c4ba0dcb05d5aa5ff47cfe1fba2225b2c9",
+        "bytes": 550,
+        "licenseLines": [],
+        "lines": 10,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/installation/external-packages.md": {
+        "blob": "e2a4b2e9b4521923861126b5d43a5c616927ff56",
+        "bytes": 5614,
+        "licenseLines": [],
+        "lines": 67,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/introduction.md": {
+        "blob": "1b3eb22a8ef66f33dad5b2ce3e56ae1672cfd7b4",
+        "bytes": 249,
+        "licenseLines": [],
+        "lines": 3,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/supported-docking-programs-and-scoring-functions.md": {
+        "blob": "361dfeccf1f93e3d95d009c0f52aff548f1f6e61",
+        "bytes": 21387,
+        "licenseLines": [],
+        "lines": 607,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/troubleshooting.md": {
+        "blob": "14a554ed2a16b0f24357f626d02f7683ee403257",
+        "bytes": 145,
+        "licenseLines": [],
+        "lines": 3,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/using-afvs-2.0/README.md": {
+        "blob": "0a7dddf5e98acf5b3c2479fb4e285ac480b1a6f2",
+        "bytes": 722,
+        "licenseLines": [],
+        "lines": 14,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/using-afvs-2.0/monitoring-the-workflow.md": {
+        "blob": "3b15838d1230a59f187dbc12ee8d1aef54b92aaf",
+        "bytes": 286,
+        "licenseLines": [],
+        "lines": 14,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/using-afvs-2.0/preparing-the-workflow.md": {
+        "blob": "493d4e4fb549dabf5cb7b2dbd617511da2c18196",
+        "bytes": 3322,
+        "licenseLines": [],
+        "lines": 43,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/using-afvs-2.0/the-completed-workflow.md": {
+        "blob": "251464b69cd1cf152f1e064832a7e6f69eafced0",
+        "bytes": 3792,
+        "licenseLines": [],
+        "lines": 62,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/using-afvs/README.md": {
+        "blob": "06f2e32ed1aa9409107b91624c9a7ed87347f39a",
+        "bytes": 14,
+        "licenseLines": [],
+        "lines": 2,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/using-afvs/monitoring-the-workflow.md": {
+        "blob": "8893fd064a8c1f3205c3c3172d43dcc44503d662",
+        "bytes": 27,
+        "licenseLines": [],
+        "lines": 2,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/using-afvs/preparing-the-workflow.md": {
+        "blob": "add62fca4a63e00a413351beac97186bb460394b",
+        "bytes": 26,
+        "licenseLines": [],
+        "lines": 2,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/using-afvs/the-completed-workflow.md": {
+        "blob": "2aa64eb2d34015724f39bb1b814696b3bfa4cd53",
+        "bytes": 26,
+        "licenseLines": [],
+        "lines": 2,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/afvs/version-history.md": {
+        "blob": "7ed189c851b2e3798ea2e39843ce69b19f22e411",
+        "bytes": 235,
+        "licenseLines": [],
+        "lines": 15,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/backgrounds-and-principles/README.md": {
+        "blob": "19d37e104276996bbc8ea31a045f22272e8031b0",
+        "bytes": 365,
+        "licenseLines": [],
+        "lines": 10,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/backgrounds-and-principles/directory-structure.md": {
+        "blob": "91fd73ce7faefea0a692a3255532758d67abd5b8",
+        "bytes": 2992,
+        "licenseLines": [],
+        "lines": 41,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/backgrounds-and-principles/input-and-output-databases.md": {
+        "blob": "9a9482fec295999be33bb40a3dba67e1d4a14d80",
+        "bytes": 3028,
+        "licenseLines": [],
+        "lines": 62,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/backgrounds-and-principles/job-organization.md": {
+        "blob": "5084f12f6f4bded43668110750b5d322d25dbe07",
+        "bytes": 2122,
+        "licenseLines": [],
+        "lines": 27,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/further-resources.md": {
+        "blob": "1d0227f96e1bd58824ae61db5093eacb464a642b",
+        "bytes": 871,
+        "licenseLines": [],
+        "lines": 13,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/general-features.md": {
+        "blob": "c5c87c8adee484afeff7026e59d6a063d2f5dd27",
+        "bytes": 3372,
+        "licenseLines": [
+          53
+        ],
+        "lines": 56,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/installation/README.md": {
+        "blob": "2772011cd1c77a910c56c6e496ffe53a9f15e856",
+        "bytes": 215,
+        "licenseLines": [],
+        "lines": 7,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/installation/adaptiveflow.md": {
+        "blob": "c5677f1a692acce1419a437c9d38240cb0d76b44",
+        "bytes": 2770,
+        "licenseLines": [],
+        "lines": 79,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/installation/aftools.md": {
+        "blob": "958bb091593c91792885916556fce8abb357eeff",
+        "bytes": 416,
+        "licenseLines": [],
+        "lines": 13,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/installation/prerequisities.md": {
+        "blob": "673d3c014c817dd4bd7bc76b6a69dcdfd26fa275",
+        "bytes": 1242,
+        "licenseLines": [],
+        "lines": 20,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/installation/uninstallation.md": {
+        "blob": "fd2e8429200c3e06cc941f2074a39ee950c8c3c0",
+        "bytes": 306,
+        "licenseLines": [],
+        "lines": 16,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/running-adaptiveflow-in-the-cloud.md": {
+        "blob": "84b23f856290d8730d9ce17e0812e08da9875d3a",
+        "bytes": 2349,
+        "licenseLines": [],
+        "lines": 31,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/troubleshooting.md": {
+        "blob": "64624b5f384ae38ab0d99ecfe601a8145a7be333",
+        "bytes": 2838,
+        "licenseLines": [],
+        "lines": 60,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/using-adaptiveflow/README.md": {
+        "blob": "071a454ce867ff866f679b08c8b25dea92b3d59b",
+        "bytes": 552,
+        "licenseLines": [],
+        "lines": 13,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/using-adaptiveflow/adaptiveflow-commands.md": {
+        "blob": "4a0b492af3c52979fe4b25db5c75764caa271c20",
+        "bytes": 1875,
+        "licenseLines": [],
+        "lines": 35,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/using-adaptiveflow/controlling-the-workflow.md": {
+        "blob": "b4456e8ca3f1d760fdb9e18e441540b814e59649",
+        "bytes": 4026,
+        "licenseLines": [],
+        "lines": 45,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/using-adaptiveflow/monitoring-the-workflow.md": {
+        "blob": "3fe1f88d8573b5930930caaf451483485b10a1a7",
+        "bytes": 285,
+        "licenseLines": [],
+        "lines": 10,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/using-adaptiveflow/preparing-the-workflow.md": {
+        "blob": "f8c2aa524740cac9eaa3bd82c449b4d38a281443",
+        "bytes": 7921,
+        "licenseLines": [],
+        "lines": 116,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/using-adaptiveflow/starting-the-workflow.md": {
+        "blob": "b293e72feb2cdc81199d3abf4da6187dd4f193c5",
+        "bytes": 406,
+        "licenseLines": [],
+        "lines": 18,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/using-adaptiveflow/the-completed-workflow.md": {
+        "blob": "1f14ac5b81287f0a9954980db39551632291b189",
+        "bytes": 338,
+        "licenseLines": [],
+        "lines": 14,
+        "mode": "100644",
+        "retained": false
+      },
+      "docs/documentation/version-history.md": {
+        "blob": "0b6a79a42755c044b724314a75e08e9af0d4f14b",
+        "bytes": 87,
+        "licenseLines": [],
+        "lines": 8,
+        "mode": "100644",
+        "retained": false
+      },
+      "input-files/README.md": {
+        "blob": "e00ac540eea7c285e45232a43406245ec545bbac",
+        "bytes": 377,
+        "licenseLines": [],
+        "lines": 6,
+        "mode": "100644",
+        "retained": false
+      },
+      "input-files/ligand-library/README.md": {
+        "blob": "67af8af1af3776b615188d76c7dfabd59d5b2a84",
+        "bytes": 355,
+        "licenseLines": [],
+        "lines": 5,
+        "mode": "100644",
+        "retained": false
+      },
+      "input-files/receptors/README.md": {
+        "blob": "daa28e043784ea66117ca1182691a72768eec43e",
+        "bytes": 296,
+        "licenseLines": [],
+        "lines": 3,
+        "mode": "100644",
+        "retained": false
+      },
+      "output-files/README.md": {
+        "blob": "0cd1338af31912fab25eedc93d047350c4715608",
+        "bytes": 222,
+        "licenseLines": [],
+        "lines": 7,
+        "mode": "100644",
+        "retained": false
+      },
+      "tools/afvs_build_docker.sh": {
+        "blob": "c4635683f702956c02922e931bc973e0d3dfc6af",
+        "bytes": 1597,
+        "licenseLines": [
+          3,
+          8,
+          9,
+          15,
+          17,
+          18
+        ],
+        "lines": 29,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/afvs_gen_sparse.py": {
+        "blob": "e1027b16a2c7c735d00820328917255173253e08",
+        "bytes": 8381,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 270,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/afvs_get_status.py": {
+        "blob": "3ed798a6a580edecc801531eed9afee9c672f6b6",
+        "bytes": 16561,
+        "licenseLines": [
+          4,
+          5,
+          10,
+          11,
+          17,
+          19,
+          20
+        ],
+        "lines": 482,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/afvs_get_top_results.py": {
+        "blob": "7ef6f20f0af3216ce240647e03878975907095cd",
+        "bytes": 8239,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 265,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/afvs_killall_awsbatch.py": {
+        "blob": "0c80ebef3c44c7770f27639061d63acc8d229817",
+        "bytes": 3703,
+        "licenseLines": [
+          4,
+          5,
+          10,
+          11,
+          17,
+          19,
+          20
+        ],
+        "lines": 133,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/afvs_postprocess_atg-prescreen.sh": {
+        "blob": "4c592e023343bbb68971f4e6c97f1c58cf85992b",
+        "bytes": 1936,
+        "licenseLines": [],
+        "lines": 47,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/afvs_prepare_atg-primary-screen-folders.sh": {
+        "blob": "a03c730cb3a7f735c853cfd0dc673e7fdcb4b62d",
+        "bytes": 6112,
+        "licenseLines": [],
+        "lines": 102,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/afvs_prepare_atg-primary-screen-todo-files.sh": {
+        "blob": "50a917c97a135e3b58d6637906c1ce99c2c2d216",
+        "bytes": 4331,
+        "licenseLines": [],
+        "lines": 77,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/afvs_prepare_folders.py": {
+        "blob": "dce66e14c99649d1d61d24fdd1dfef2646b3d505",
+        "bytes": 15754,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 388,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/afvs_prepare_workunits.py": {
+        "blob": "708a61104e29dbddeef3abb117bcc364093d4ef7",
+        "bytes": 13862,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 436,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/afvs_submit_jobs.py": {
+        "blob": "42446cfec24a3c856d9884e3377ac5d56cd4ccb8",
+        "bytes": 11289,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 353,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/afvs_verify_collections.py": {
+        "blob": "df570c3365644637a53ec25fd80698ea6500eb81",
+        "bytes": 4823,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 176,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/bin/AutoDock-Koto": {
+        "blob": "46c3340343235d8124758f8f19b33f86c0b0e0c4",
+        "bytes": 12779744,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/AutodockVina_1.1.2": {
+        "blob": "70339da1ed7701a0ced0866bd8978f3c4d3dd72e",
+        "bytes": 4667176,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/AutodockVina_1.2": {
+        "blob": "d6a1fad3007497c77fab83e8631fcc8e9d19e5ba",
+        "bytes": 4979416,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/NNScore2.py": {
+        "blob": "50049a6f2e6328bd3d19581b742e05ac57c25e5c",
+        "bytes": 3563325,
+        "licenseLines": [
+          1,
+          2,
+          24
+        ],
+        "lines": 2366,
+        "mode": "100644",
+        "retained": false
+      },
+      "tools/bin/PSOVina": {
+        "blob": "0427c61aae759a519774616530f496d6ed28d257",
+        "bytes": 3678640,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/RLDOCK": {
+        "blob": "3241ea365dc2ffcfbc1979b53f80f51f1fe1a325",
+        "bytes": 280704,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/charges.py": {
+        "blob": "5ab7da7fe1f14b4e88afd7d052901a242e2ec6ea",
+        "bytes": 328,
+        "licenseLines": [],
+        "lines": 12,
+        "mode": "100644",
+        "retained": false
+      },
+      "tools/bin/dock_fred.py": {
+        "blob": "549233747748f53cb84c94e2f849c8c390877ac5",
+        "bytes": 9297,
+        "licenseLines": [
+          20,
+          21,
+          22
+        ],
+        "lines": 254,
+        "mode": "100644",
+        "retained": false
+      },
+      "tools/bin/dockprep.py": {
+        "blob": "15cd8e402688d13dfce37b3a44ac4152bb572986",
+        "bytes": 467,
+        "licenseLines": [],
+        "lines": 17,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/gbsa.in": {
+        "blob": "834bb52baf61cac62ff8eb89e4b9eb404c6fd03e",
+        "bytes": 70,
+        "licenseLines": [],
+        "lines": 7,
+        "mode": "100644",
+        "retained": false
+      },
+      "tools/bin/gwovina": {
+        "blob": "09a688648dd044f7b243eab7cc6f11f3bb35d12a",
+        "bytes": 918736,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/idock": {
+        "blob": "cd8cb73381e5af576395ef05a72471dadfaf02c2",
+        "bytes": 5342320,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/ledock": {
+        "blob": "f19cc2110f5660571194c94080deb73cedf47e34",
+        "bytes": 362677,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/min.in": {
+        "blob": "369f37bd434a648d5291fa515539c0fd4a4f1fa7",
+        "bytes": 179,
+        "licenseLines": [],
+        "lines": 13,
+        "mode": "100644",
+        "retained": false
+      },
+      "tools/bin/qvina02": {
+        "blob": "85281985807632dc6d2e0a8564d2a3c027166f49",
+        "bytes": 3317424,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/qvina02_avx512": {
+        "blob": "cdf5c8a0d26e190acdfc8b9128cec069c8be212e",
+        "bytes": 4543304,
+        "mode": "100644",
+        "retained": false
+      },
+      "tools/bin/qvina_w": {
+        "blob": "908d441986cc05050852451f8d52a3142ee6ef4a",
+        "bytes": 4279488,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/smina": {
+        "blob": "a45cdf66713045c6575907f031925a490ba844bd",
+        "bytes": 7643920,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/sqs": {
+        "blob": "134a7984889c18e616725edd84d362dcffeefee6",
+        "bytes": 1503,
+        "licenseLines": [
+          3,
+          8,
+          9,
+          15,
+          17,
+          18
+        ],
+        "lines": 42,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/time_bin": {
+        "blob": "979717b4c9438603c8eee16c4ffbf2b910e2a02b",
+        "bytes": 14848,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/tleap_c.in": {
+        "blob": "259626600d39006ab549898a79274470d5367384",
+        "bytes": 294,
+        "licenseLines": [],
+        "lines": 10,
+        "mode": "100644",
+        "retained": false
+      },
+      "tools/bin/tleap_r.in": {
+        "blob": "5720a687355919dea6b6bf4deff782513c37934d",
+        "bytes": 142,
+        "licenseLines": [],
+        "lines": 6,
+        "mode": "100644",
+        "retained": false
+      },
+      "tools/bin/vina": {
+        "blob": "6511a2ee95bcd58f2d72d13fdbaa122c9a54ccc4",
+        "bytes": 3182502,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/vina_carb": {
+        "blob": "06c5b773ccd624017d019023f799ff3e679f8865",
+        "bytes": 3631014,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/bin/vina_xb": {
+        "blob": "e60a21fdcc74a769ec25d6deccdb51626cb7b100",
+        "bytes": 3510688,
+        "mode": "100755",
+        "retained": false
+      },
+      "tools/docker/Dockerfile": {
+        "blob": "847a298e6b757bbe8e4cc0dbda066f72cc412123",
+        "bytes": 2296,
+        "licenseLines": [
+          1,
+          6,
+          7,
+          13,
+          15,
+          16
+        ],
+        "lines": 65,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/templates/DOCKING_SOFTWARE_NOTES.md": {
+        "blob": "c4a6f03a3b2898dfee0f6adbbef2663e4d7893a0",
+        "bytes": 16020,
+        "licenseLines": [],
+        "lines": 551,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/templates/afvs_run.py": {
+        "blob": "da827181ef0b9127bb88f7b3c080c2444d081f56",
+        "bytes": 168145,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 4274,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/templates/all.ctrl": {
+        "blob": "6c7d1b650eacf663e7c094250dc75c06b665fab3",
+        "bytes": 13306,
+        "licenseLines": [],
+        "lines": 337,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/templates/create_todofile_atg-primaryscreen.py": {
+        "blob": "bc163cbef8934adf25b7710dd25adff50f7ecd93",
+        "bytes": 13203,
+        "licenseLines": [],
+        "lines": 274,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/templates/template1.awsbatch.sh": {
+        "blob": "ab17060957e331348ae82f71bf3e28bf56825476",
+        "bytes": 1267,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 40,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/templates/template1.bash": {
+        "blob": "1192d3414539cfdad237b35643ab1d7d0eb05985",
+        "bytes": 1684,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 41,
+        "mode": "100755",
+        "retained": true
+      },
+      "tools/templates/template1.slurm.sh": {
+        "blob": "0171a6f77ece5f8e14904ce5f6498f0692fb856a",
+        "bytes": 2404,
+        "licenseLines": [
+          3,
+          4,
+          9,
+          10,
+          16,
+          18,
+          19
+        ],
+        "lines": 71,
+        "mode": "100644",
+        "retained": true
+      },
+      "tools/templates/todo.all": {
+        "blob": "6e2adec20a1130b92ed49a8af2521b0a0c6134ce",
+        "bytes": 1927397,
+        "licenseLines": [],
+        "lines": 87609,
+        "mode": "100644",
+        "retained": false
+      },
+      "tools/templates/utils.py": {
+        "blob": "dd653b874e7ae39719ce00be916595ac16084786",
+        "bytes": 1570,
+        "licenseLines": [],
+        "lines": 47,
+        "mode": "100644",
+        "retained": true
+      },
+      "tutorials/.gitbook/assets/Enamine_REAL_Space_2022q12_sparse.todo": {
+        "blob": "6e2adec20a1130b92ed49a8af2521b0a0c6134ce",
+        "bytes": 1927397,
+        "licenseLines": [],
+        "lines": 87609,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/.gitbook/assets/Screenshot at 2019-03-18 08-02-56.png": {
+        "blob": "f381b33fb60aae60d14ba5769845c259e3034761",
+        "bytes": 842603,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/.gitbook/assets/Screenshot at 2019-03-18 08-03-10.png": {
+        "blob": "ba47cc53963412a5a3ba65b51c3b13ef1d9f474d",
+        "bytes": 800653,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/.gitbook/assets/Screenshot at 2019-03-18 08-03-18.png": {
+        "blob": "c86f85fb3a7b5077619f177ce51e1c9aa6974c56",
+        "bytes": 700541,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/.gitbook/assets/Screenshot at 2019-03-18 08-06-11.png": {
+        "blob": "6429f7a1480712973b1801c8743a5e40fa4edbdb",
+        "bytes": 223849,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/.gitbook/assets/Screenshot at 2019-03-19 08-30-57.png": {
+        "blob": "ef8559681731bd861f63b3376377cf8d7235922a",
+        "bytes": 142083,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/.gitbook/assets/all.ctrl": {
+        "blob": "7d8b953d0b4d96b4af2ecbf94c878bda6a21bbff",
+        "bytes": 13499,
+        "licenseLines": [],
+        "lines": 353,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/.gitbook/assets/extract_poses_to_folder.py": {
+        "blob": "253cc29b94832b0869fa21384b9ee1dd60f2db53",
+        "bytes": 1365,
+        "licenseLines": [],
+        "lines": 38,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/.gitbook/assets/extract_scores.py": {
+        "blob": "fae06fde0cf56ddc0c630c439d3481b7b53738ac",
+        "bytes": 1798,
+        "licenseLines": [],
+        "lines": 48,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/.gitbook/assets/test_tutorial_gitbook.yaml": {
+        "blob": "6088821cc44e650357659418075ad8417cd88a73",
+        "bytes": 3266,
+        "licenseLines": [
+          1,
+          3,
+          4,
+          5,
+          7,
+          10,
+          12,
+          13
+        ],
+        "lines": 117,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/README.md": {
+        "blob": "d70ff6985797bf08a8c13dc86a759b1db368a80d",
+        "bytes": 435,
+        "licenseLines": [],
+        "lines": 14,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/SUMMARY.md": {
+        "blob": "e3afcd94a61d5ba667fcb307cfe8851f731dc594",
+        "bytes": 2347,
+        "licenseLines": [],
+        "lines": 32,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-1-afvs-on-aws/installation.md": {
+        "blob": "83710cfb6ee51a230b54e8a03c62f00c2669bea0",
+        "bytes": 3024,
+        "licenseLines": [],
+        "lines": 73,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-1-afvs-on-aws/introduction.md": {
+        "blob": "0a1e17c2b352baa4f21160e03befc21c711f28c1",
+        "bytes": 2426,
+        "licenseLines": [],
+        "lines": 47,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-1-afvs-on-aws/monitoring-the-atg-prescreen.md": {
+        "blob": "7b22e9dbc7ee22300c6031c3a334d804363cb314",
+        "bytes": 461,
+        "licenseLines": [],
+        "lines": 13,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-1-afvs-on-aws/postprocessing-the-atg-prescreen.md": {
+        "blob": "57d63789a51269aef279153a1675af6a1716604a",
+        "bytes": 1814,
+        "licenseLines": [],
+        "lines": 29,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-1-afvs-on-aws/postprocessing-the-output-data.md": {
+        "blob": "e176aa0d0fcd4d18422bb99a2f34cdf85367a651",
+        "bytes": 349,
+        "licenseLines": [],
+        "lines": 9,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-1-afvs-on-aws/preparing-the-atg-primary-screen.md": {
+        "blob": "dab6cce0e1aa0df1843677565ad9f83fa9739081",
+        "bytes": 4150,
+        "licenseLines": [],
+        "lines": 51,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-1-afvs-on-aws/running-the-atg-primary-screen.md": {
+        "blob": "a5b8ec7fd6df6cce215671cade5a8760639ee98b",
+        "bytes": 386,
+        "licenseLines": [],
+        "lines": 9,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-1-afvs-on-aws/setting-up-the-atg-prescreen.md": {
+        "blob": "058ab5df2b104b94bd436f8834153ff3a603ed60",
+        "bytes": 4564,
+        "licenseLines": [],
+        "lines": 80,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-1-afvs-on-aws/starting-the-atg-prescreen.md": {
+        "blob": "26e2bde132a5a1ceee6b0e4305ceaee1e7653230",
+        "bytes": 923,
+        "licenseLines": [],
+        "lines": 20,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/installation.md": {
+        "blob": "158be62b41a8dd9f655797519b315f51ceb74021",
+        "bytes": 5678,
+        "licenseLines": [],
+        "lines": 152,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/introduction.md": {
+        "blob": "c321f560235833309b1f9f12df6807130dac69b3",
+        "bytes": 2673,
+        "licenseLines": [],
+        "lines": 54,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/monitoring-the-workflow.md": {
+        "blob": "890e5afbe863766996a47456c2db47ce1029a153",
+        "bytes": 784,
+        "licenseLines": [],
+        "lines": 11,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/postprocessing-the-atg-prescreen.md": {
+        "blob": "798e6878245ace84b763ed2a2877d42335dac02b",
+        "bytes": 1678,
+        "licenseLines": [],
+        "lines": 19,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/postprocessing-the-output-data.md": {
+        "blob": "10ed99ca68e9aeba8c3ad5939d9552304b00a733",
+        "bytes": 332,
+        "licenseLines": [],
+        "lines": 9,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/preparing-the-atg-primary-screen.md": {
+        "blob": "319f295b7097334a2090a1fa6bcb3ad6bf6f61fb",
+        "bytes": 1728,
+        "licenseLines": [],
+        "lines": 31,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/running-the-atg-primary-screen.md": {
+        "blob": "16d9ed52764d87849a902d6ff40b00b3a5247367",
+        "bytes": 401,
+        "licenseLines": [],
+        "lines": 9,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/setting-up-the-workflow.md": {
+        "blob": "161f3d770398ba3a1c9e18a50ce8f674eb8be6c0",
+        "bytes": 4107,
+        "licenseLines": [],
+        "lines": 76,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/starting-the-atg-prescreen.md": {
+        "blob": "58f0d0c887ca8edb83ec1af51222fb71eb98ddbf",
+        "bytes": 975,
+        "licenseLines": [],
+        "lines": 20,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/the-completed-workflow/README.md": {
+        "blob": "e4148deddb746be77ba99f832f2cf719b64850cc",
+        "bytes": 4627,
+        "licenseLines": [],
+        "lines": 92,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/the-completed-workflow/extracting-and-viewing-the-results.md": {
+        "blob": "928716befb6ecb0f4f0e9badbb4b6d6bbfee8c94",
+        "bytes": 1221,
+        "licenseLines": [],
+        "lines": 21,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/the-completed-workflow/installing-adaptiveflow2.0.md": {
+        "blob": "d5ee9937ebd8b80816af800d2922f20125d243a7",
+        "bytes": 1693,
+        "licenseLines": [],
+        "lines": 61,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/the-completed-workflow/local-installation-and-deployment-of-hpc-toolkit.md": {
+        "blob": "af85b1e1ddc3e04f93452ce8364a07da8867635a",
+        "bytes": 1749,
+        "licenseLines": [],
+        "lines": 46,
+        "mode": "100644",
+        "retained": false
+      },
+      "tutorials/tutorial-2-afvs-on-slurm/the-completed-workflow/screening-the-sparse-library-with-adaptiveflow.md": {
+        "blob": "af8fddb694bd75b3636fcce67f3156546dfa1bb2",
+        "bytes": 1603,
+        "licenseLines": [],
+        "lines": 50,
+        "mode": "100644",
+        "retained": false
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+AdaptiveFlow integration — license audit and release gates
+
+The publication https://doi.org/10.1038/s41587-026-03217-x lists the Gorgulla Lab
+repositories https://github.com/QuantumAI4Bio/AdaptiveFlow-VS and
+https://github.com/QuantumAI4Bio/AdaptiveFlow-LP under Code availability.
+Both READMEs state GNU GPL version 2. Both root LICENSE files inspected before
+acquisition are the GNU GPL, June 1991, Git blob d159169d1050894d3ea3b98e1c965c4058208fe1.
+Treat these as GPLv2 unless a particular file grants additional terms. The sample
+notice in the license appendix is not itself a blanket grant of later versions.
+
+Quantein may run, study and adapt the software privately, including commercial
+internal use. GPLv2 has no general remote-network source offer trigger. Review
+each transfer, including containers delivered to customers or separate entities.
+When distributing covered works, retain license text, copyrights, disclaimers
+and applicable interactive notices. Identify modified files prominently and
+date changes. License covered derivative works as a whole under the applicable
+GPL at no license charge, with no additional downstream restrictions. For
+binaries supply complete matching machine-readable source, including changes,
+interface definitions and scripts controlling compilation and installation,
+or comply fully with another applicable GPLv2 section 3 option. Do not rely
+on an upstream GitHub URL as a substitute for supplying required source.
+
+Keep upstream sources and Quantein changes traceable. Assess combined-work
+status before external release. A process boundary, separate repo, API or image
+alone does not decide the scope of copyleft. Apache-2.0 code such as Vina
+raises compatibility questions in a combined GPLv2-only work. Do not merge
+such code into the GPLv2 program. Check each independently invoked program,
+data set, pretrained checkpoint and bundled binary separately. Source access
+does not grant rights to external libraries or every docking protocol.
+No public distribution, blanket commercial clearance or new license for
+independent Quantein code is implied. Consult qualified counsel before release.
+
+Primary references
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html (sections 0–3, 6–7, 9, 11–12)
+https://www.gnu.org/licenses/gpl-faq.en.html
+https://apache.org/licenses/GPL-compatibility.html
+
+Pinned-source addendum after file inspection
+AFVS v1.0.0 e1f09e04a1f3026655f38e36bd1edf423b0d61d6
+AFLP v1.0.0 b201c28d48fbaec75b6610fe403cfabeaaf6495d
+
+The tagged root license blobs match the audit above. The specific afvs_run.py
+grant is GPL-2.0-or-later. The aflp_run.py grant is GPL-3.0-or-later.
+These headers credit Christoph Gorgulla and Amazon.com, Inc. or affiliates.
+The ATG selector has no file-level grant. Retain the repo GPLv2 terms for it.
+Do not relicense the entire tree as GPLv3 or assume that the v2 root overrides
+the v3 header. Both license texts accompany the source. For GPLv3 code also
+observe sections 4–6 on verbatim/modified source, corresponding source and any
+applicable installation information, plus downstream and patent obligations.
+https://www.gnu.org/licenses/gpl-3.0.en.html
+
+Retain the runners unchanged. Invoke the ATG script independently on files.
+The distribution status of combinations of these works, proprietary products
+and Apache-licensed dependencies remains subject to legal review. Restrict
+this build to internal testing until that review, including a check with the
+authors on the conflicting license versions and standalone selector. No vendor
+tools/bin executables, commercial software, model weights or Enamine collections
+are included in the retained source subset. See docs/ADAPTIVEFLOW.md for scope.

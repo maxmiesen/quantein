@@ -1,0 +1,75 @@
+x-runtime: &runtime
+  build:
+    context: .
+    target: science
+  environment: &env
+    DATABASE_URL: postgresql://quantein:${POSTGRES_PASSWORD:?Set a random hex password in .env}@postgres:5432/quantein
+    REDIS_URL: redis://valkey:6379/0
+    ALLOW_GUEST: "0"
+    SECURE_COOKIE: "${SECURE_COOKIE:-0}"
+    OLLAMA_URL: "${OLLAMA_URL:-http://host.docker.internal:11434}"
+    QWEN_MODEL: "${QWEN_MODEL:-qwen3:4b-instruct}"
+  init: true
+  user: "10001"
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  pids_limit: 96
+  mem_limit: 3g
+  cpus: 2
+  tmpfs:
+    - /tmp:rw,nosuid,nodev,size=512m,mode=1777
+  volumes:
+    - artifacts:/data
+  restart: unless-stopped
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: quantein
+      POSTGRES_DB: quantein
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes: [database:/var/lib/postgresql/data]
+    networks: [internal]
+    healthcheck:
+      test: ["CMD","pg_isready","-U","quantein"]
+      interval: 4s
+      retries: 15
+  valkey:
+    image: valkey/valkey:8-alpine
+    networks: [internal]
+    healthcheck:
+      test: ["CMD","valkey-cli","ping"]
+      interval: 4s
+      retries: 15
+  api:
+    <<: *runtime
+    networks: [internal,edge]
+    depends_on:
+      postgres: {condition: service_healthy}
+      valkey: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","python","-c","from urllib.request import urlopen; urlopen('http://127.0.0.1:8765/api/openapi.json', timeout=3)"]
+      interval: 5s
+      retries: 15
+  worker:
+    <<: *runtime
+    networks: [internal]
+    command: ["python","-m","server.jobs"]
+    depends_on:
+      api: {condition: service_healthy}
+  web:
+    build:
+      context: .
+      target: web
+    ports: ["127.0.0.1:3000:3000"]
+    networks: [edge]
+    depends_on:
+      api: {condition: service_healthy}
+networks:
+  internal:
+    internal: true
+  edge: {}
+volumes:
+  artifacts: {}
+  database: {}

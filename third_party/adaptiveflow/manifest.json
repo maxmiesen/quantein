@@ -1,0 +1,519 @@
+{
+  "pins": {
+    "LP": "b201c28d48fbaec75b6610fe403cfabeaaf6495d",
+    "VS": "e1f09e04a1f3026655f38e36bd1edf423b0d61d6"
+  },
+  "protocols": {
+    "AutodockVina_1.2": {
+      "handlers": {
+        "end": "docking_finish_vina",
+        "ligands": "'single'",
+        "start": "docking_start_vina"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "AutodockZN": {
+      "handlers": {
+        "end": "docking_finish_vina",
+        "ligands": "'single'",
+        "start": "docking_start_autodockzn"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "CovDock": {
+      "handlers": {
+        "end": "docking_finish_covdock",
+        "ligands": "'single'",
+        "start": "docking_start_covdock"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "FRED": {
+      "handlers": {
+        "end": "docking_finish_fred",
+        "ligands": "'single'",
+        "start": "docking_start_fred"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "FitDock": {
+      "handlers": {
+        "end": "docking_finish_FitDock",
+        "ligands": "'single'",
+        "start": "docking_start_FitDock"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "Flexx": {
+      "handlers": {
+        "end": "docking_finish_flexx",
+        "ligands": "'single'",
+        "start": "docking_start_flexx"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "GalaxyDock3": {
+      "handlers": {
+        "end": "docking_finish_galaxydock3",
+        "ligands": "'single'",
+        "start": "docking_start_galaxydock3"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "Glide_HTVS": {
+      "handlers": {
+        "end": "docking_finish_glide_htvs",
+        "ligands": "'single'",
+        "start": "docking_start_glide_htvs"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "Glide_SP": {
+      "handlers": {
+        "end": "docking_finish_glide_sp",
+        "ligands": "'single'",
+        "start": "docking_start_glide_sp"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "Glide_XP": {
+      "handlers": {
+        "end": "docking_finish_glide_xp",
+        "ligands": "'single'",
+        "start": "docking_start_glide_xp"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "HDock": {
+      "handlers": {
+        "end": "docking_finish_HDock",
+        "ligands": "'single'",
+        "start": "docking_start_HDock"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "LigandFit": {
+      "handlers": {
+        "end": "docking_finish_ligandfit",
+        "ligands": "'single'",
+        "start": "docking_start_ligandfit"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "LightDock": {
+      "handlers": {
+        "end": "docking_finish_LightDock",
+        "ligands": "'single'",
+        "start": "docking_start_LightDock"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "M-Dock": {
+      "handlers": {
+        "end": "docking_finish_mdock",
+        "ligands": "'single'",
+        "start": "docking_start_mdock"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "MCDock": {
+      "handlers": {
+        "end": "docking_finish_mcdock",
+        "ligands": "'single'",
+        "start": "docking_start_mcdock"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "Molegro": {
+      "handlers": {
+        "end": "docking_finish_Molegro",
+        "ligands": "'single'",
+        "start": "docking_start_Molegro"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "MpSDockZN": {
+      "handlers": {
+        "end": "docking_finish_MpSDockZN",
+        "ligands": "'single'",
+        "start": "docking_start_MpSDockZN"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "PSOVina": {
+      "handlers": {
+        "end": "docking_finish_PSOVina",
+        "ligands": "'single'",
+        "start": "docking_start_PSOVina"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "RLDock": {
+      "handlers": {
+        "end": "docking_finish_rldock",
+        "ligands": "'single'",
+        "start": "docking_start_rldock"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "SEED": {
+      "handlers": {
+        "end": "docking_finish_SEED",
+        "ligands": "'single'",
+        "start": "docking_start_SEED"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "adfr": {
+      "handlers": {
+        "end": "docking_finish_adfr",
+        "ligands": "'single'",
+        "start": "docking_start_adfr"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "autodock_cpu": {
+      "handlers": {
+        "end": "docking_finish_autodock",
+        "ligands": "'single'",
+        "start": "docking_start_autodock_cpu"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "autodock_gpu": {
+      "handlers": {
+        "end": "docking_finish_autodock",
+        "ligands": "'single'",
+        "start": "docking_start_autodock_gpu"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "autodock_koto": {
+      "handlers": {
+        "end": "docking_finish_autodock_koto",
+        "ligands": "'single'",
+        "start": "docking_start_autodock_koto"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "dock6": {
+      "handlers": {
+        "end": "docking_finish_dock6",
+        "ligands": "'single'",
+        "start": "docking_start_dock6"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "gnina": {
+      "handlers": {
+        "end": "docking_finish_smina",
+        "ligands": "'single'",
+        "start": "docking_start_gnina"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "gold": {
+      "handlers": {
+        "end": "docking_finish_gold",
+        "ligands": "'single'",
+        "start": "docking_start_gold"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "gwovina": {
+      "handlers": {
+        "end": "docking_finish_vina",
+        "ligands": "'single'",
+        "start": "docking_start_vina"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "iGemDock": {
+      "handlers": {
+        "end": "docking_finish_igemdock",
+        "ligands": "'single'",
+        "start": "docking_start_igemdock"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "idock": {
+      "handlers": {
+        "end": "docking_finish_idock",
+        "ligands": "'single'",
+        "start": "docking_start_idock"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "ledock": {
+      "handlers": {
+        "end": "docking_finish_ledock",
+        "ligands": "'single'",
+        "start": "docking_start_ledock"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "plants": {
+      "handlers": {
+        "end": "docking_finish_plants",
+        "ligands": "'single'",
+        "start": "docking_start_plants"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "qvina02": {
+      "handlers": {
+        "end": "docking_finish_vina",
+        "ligands": "'single'",
+        "start": "docking_start_vina"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "qvina_w": {
+      "handlers": {
+        "end": "docking_finish_vina",
+        "ligands": "'single'",
+        "start": "docking_start_vina"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "rDock": {
+      "handlers": {
+        "end": "docking_finish_rdock",
+        "ligands": "'single'",
+        "start": "docking_start_rdock"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "rosetta-ligand": {
+      "handlers": {
+        "end": "docking_finish_rosetta_ligand",
+        "ligands": "'single'",
+        "start": "docking_start_rosetta_ligand"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_Hawkins_GBSA": {
+      "handlers": {
+        "end": "scoring_finish_hawkins_gbsa",
+        "ligands": "'single'",
+        "start": "scoring_start_hawkins_gbsa"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_MM_GBSA": {
+      "handlers": {
+        "end": "scoring_finish_mm_gbsa",
+        "ligands": "'single'",
+        "start": "scoring_start_mm_gbsa"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_PLANTS_chemplp": {
+      "handlers": {
+        "end": "scoring_finish_PLANTS_chemplp",
+        "ligands": "'single'",
+        "start": "scoring_start_PLANTS_chemplp"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_PLANTS_plp": {
+      "handlers": {
+        "end": "scoring_finish_PLANTS_plp",
+        "ligands": "'single'",
+        "start": "scoring_start_PLANTS_plp"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_PLANTS_plp95": {
+      "handlers": {
+        "end": "scoring_finish_PLANTS_plp95",
+        "ligands": "'single'",
+        "start": "scoring_start_PLANTS_plp95"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_ad4": {
+      "handlers": {
+        "end": "scoring_finish_ad4",
+        "ligands": "'single'",
+        "start": "scoring_start_ad4"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_asp": {
+      "handlers": {
+        "end": "scoring_finish_gold_asp",
+        "ligands": "'single'",
+        "start": "scoring_start_gold_asp"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_chemscore": {
+      "handlers": {
+        "end": "scoring_finish_gold_chemscore",
+        "ligands": "'single'",
+        "start": "scoring_start_gold_chemscore"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_dock6": {
+      "handlers": {
+        "end": "scoring_finish_dock6_contact_score",
+        "ligands": "'single'",
+        "start": "scoring_start_dock6_contact_score"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_dock6_continuous": {
+      "handlers": {
+        "end": "scoring_finish_dock6_continuous_score",
+        "ligands": "'single'",
+        "start": "scoring_start_dock6_continuous_score"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_goldscore": {
+      "handlers": {
+        "end": "scoring_finish_gold_goldscore",
+        "ligands": "'single'",
+        "start": "scoring_start_gold_goldscore"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_nnscore2.0": {
+      "handlers": {
+        "end": "scoring_finish_nnscore2",
+        "ligands": "'single'",
+        "start": "scoring_start_nnscore2"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_plp": {
+      "handlers": {
+        "end": "scoring_finish_gold_plp",
+        "ligands": "'single'",
+        "start": "scoring_start_gold_plp"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_rf-score-vs": {
+      "handlers": {
+        "end": "scoring_finish_rf",
+        "ligands": "'single'",
+        "start": "scoring_start_rf"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_smina": {
+      "handlers": {
+        "end": "scoring_finish_smina",
+        "ligands": "'single'",
+        "start": "scoring_start_smina"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_start_gnina": {
+      "handlers": {
+        "end": "scoring_finish_gnina",
+        "ligands": "'single'",
+        "start": "scoring_start_gnina"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_vina": {
+      "handlers": {
+        "end": "scoring_finish_vina",
+        "ligands": "'single'",
+        "start": "scoring_start_vina"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "scoring_vinardo": {
+      "handlers": {
+        "end": "scoring_finish_vinardo",
+        "ligands": "'single'",
+        "start": "scoring_start_vinardo"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "smina": {
+      "handlers": {
+        "end": "docking_finish_smina",
+        "ligands": "'single'",
+        "start": "docking_start_smina"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "vina": {
+      "handlers": {
+        "end": "docking_finish_vina",
+        "ligands": "'single'",
+        "start": "docking_start_vina"
+      },
+      "status": "enabled via afvs"
+    },
+    "vina_carb": {
+      "handlers": {
+        "end": "docking_finish_vina",
+        "ligands": "'single'",
+        "start": "docking_start_vina"
+      },
+      "status": "disabled, external executable and rights unverified"
+    },
+    "vina_xb": {
+      "handlers": {
+        "end": "docking_finish_vina",
+        "ligands": "'single'",
+        "start": "docking_start_vina"
+      },
+      "status": "disabled, external executable and rights unverified"
+    }
+  },
+  "sha256": {
+    "COPYING.v3": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "LP/LICENSE": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "LP/README-AWS.md": "b41253b427c6e7632817537284acdd9c7ad4a304ece566832055ff2d0aecd832",
+    "LP/README-slurm.md": "b08f124e37574e4e224884c63f5ff16e77a62f6b2b83e7fdac0563887dc2f0f2",
+    "LP/README.md": "4d2d065ba9eac6a32b848f98b216be1c0ccdfd639b81ebf9abfa8be99e3914a1",
+    "LP/tools/aflp_build_docker.sh": "ed74347bf8b8f260cf4bae3b48b508e79bc342f0e85ea6c1631e1c6446971909",
+    "LP/tools/aflp_get_details.py": "08a361c292411277604195fe37d2a2321ce984a2362c215ef23c42ebbfb79d52",
+    "LP/tools/aflp_get_failed_logs.py": "9686ec6e8734d9959ca101aa17b71eefae321575ca9845bcd457084c8eae044b",
+    "LP/tools/aflp_get_status.py": "37af5f4f0926ed323e9c6f83acf95028d99bf80bbddbfcd4c892272a9c07de7a",
+    "LP/tools/aflp_killall.py": "e4935922ac3ce6bab4fedf0ca52b4e5e71336ed02a43e667c6204f12a9538515",
+    "LP/tools/aflp_prepare_folders.py": "954ee0d1311cf3cd07c44106930a0afc1a830e94244e12ae272290c4153bc0ae",
+    "LP/tools/aflp_prepare_workunits.py": "59a054327727f681d46baa42663f5847cc37db838af2cf3ed246d8626bb0dc40",
+    "LP/tools/aflp_run.py": "bc1b183450c7f7dfd5431cd91b12d303db4ed22defe3d81575c05973ad8162ae",
+    "LP/tools/aflp_submit_jobs.py": "3eb0e7f5e229f7cc993054d2587f5c8d6d7dd1661e51265511983e1f9ff27e73",
+    "LP/tools/docker/Dockerfile": "0e8c74ae76489cebb60ef3ee66a76e59142acd36c877ea45ba9cd8096fca5827",
+    "LP/tools/helper/af/CxCalcAttr.java": "48d702420cf4b62fe84c0e38af57a9beb3b58b69452e5437d7752035f65832b2",
+    "LP/tools/templates/all.ctrl": "ca9468ba475465abacfbc1bd6bcdb0d6187571d958787154aa67ef243a38f86a",
+    "LP/tools/templates/template1.awsbatch.sh": "9dca1ba520a420cfcc9bf816da194d8cf64dcb090d3ceef42667ec01b5a2cb26",
+    "LP/tools/templates/template1.bash": "c0d86eb62dbdac019c89b3ca75ecb5174cbeb30889f6067c45fe1a623b75ce6b",
+    "LP/tools/templates/template1.slurm.sh": "9e65129defffdcf0f718a127500289205eb003dea967167fb32b5d5449f4b6e8",
+    "VS/LICENSE": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "VS/README-AWS.md": "8ef30173db9cc66be033225d105b9d78a27e98e8fc25582c962f2b86097a3c2b",
+    "VS/README-slurm.md": "1beed64476f75741adb252b02169d952664fa96c3eec9a63b368b984d3b0db0c",
+    "VS/README.md": "8b329ef19219d6ff9a93d060cb956e235c615e1c2fc7920a8bd68ab15f634aa2",
+    "VS/tools/afvs_build_docker.sh": "7f4a842c1f37cb0f15e2af9386f0e2e77cad874d81da2bb606eda0da0385945a",
+    "VS/tools/afvs_gen_sparse.py": "4a1e6b9ff7715ec7be2c08766f72a3e45e1791f85c1a2a7901a8d82c0ceb07e0",
+    "VS/tools/afvs_get_status.py": "234a8c7208e5d12c30180b1d43fc30b4ee2e6c18461b37389bc1f20a5d1dac34",
+    "VS/tools/afvs_get_top_results.py": "babeb98cc04a78bb343ced887d3ecb3c93a6595780ce835789dffa8d9b14b467",
+    "VS/tools/afvs_killall_awsbatch.py": "3a97e4b9ddfbd481bc9c2648a33781a0f1668653f6522b859d6624e43f32803b",
+    "VS/tools/afvs_postprocess_atg-prescreen.sh": "a75903b8030c2010b8e55be6e52e48d4f1682f713f30f3bf8cf7fc2bebe7b3e6",
+    "VS/tools/afvs_prepare_atg-primary-screen-folders.sh": "f0b185eca76d3f10be0e66220f6b509c247ad4d77768d8bcb3c1134eb98cd87c",
+    "VS/tools/afvs_prepare_atg-primary-screen-todo-files.sh": "f53c5bcc032c0a22fcbe5386626083e3286107659fcc5577042bd9832d0dfb3b",
+    "VS/tools/afvs_prepare_folders.py": "6668f70016972aeeaa717826867e5b90f5e6d3b25acab1b95eb24a1468c4ea8e",
+    "VS/tools/afvs_prepare_workunits.py": "18e3a4fa8c2d0f758126d3e5e02edd85eabd99adde9894ed07de564cfeae3c84",
+    "VS/tools/afvs_submit_jobs.py": "0606fae0c736a451eaa51489cec343b986ffc2d7eba3f373e0cec727e92ba51c",
+    "VS/tools/afvs_verify_collections.py": "5a32ab5a23db69ec1984f3336eb487d41d768c926289660dafe463077df3a14f",
+    "VS/tools/docker/Dockerfile": "71a85fb4b64c05177099dd63e8df49c667c84a0545354be451ad156402c7233f",
+    "VS/tools/templates/DOCKING_SOFTWARE_NOTES.md": "e6fd56ce8ea32600211faf54f7ece71145a9e5bc5cb66e26585045843528a7f5",
+    "VS/tools/templates/afvs_run.py": "7e48cb394360f2702aebffb9ff08248c2bda8bd365bf123a1e66af66938ce810",
+    "VS/tools/templates/all.ctrl": "10ecd70df90d2a373e1133f2174e80abea1699c62aefa51142dd3d1242ce0f1a",
+    "VS/tools/templates/create_todofile_atg-primaryscreen.py": "f5537242a55fb0bff605a52e52cfd0cc23b72f6e4e7b6764747254bc3649ca67",
+    "VS/tools/templates/template1.awsbatch.sh": "9c4909c4aadffa50fa2682f11fe6d6b6a16feb1bfca856a707e9dff116437103",
+    "VS/tools/templates/template1.bash": "5b504043b80f39d6670aff2edb583e612fd322e2b2ce0bcf3218bdae27f939b4",
+    "VS/tools/templates/template1.slurm.sh": "ef97d2871efc46ef7809992b882a7ccafc8fc5a8ae78ef0070261d5525440b57",
+    "VS/tools/templates/utils.py": "72586a86f31e1519f8f34f91ec7f0023657d76d91066c4370d89f66ba2264f3f"
+  }
+}

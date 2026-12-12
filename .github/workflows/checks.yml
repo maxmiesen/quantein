@@ -1,0 +1,32 @@
+name: Quantein checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: '3.12'
+      - run: npm run dev -- --setup-only
+      - run: .venv/bin/python -m pytest -q
+      - run: npm --prefix web test && npm --prefix web run typecheck && npm --prefix web run build
+      - run: web/node_modules/.bin/playwright install --with-deps chromium
+      - run: |
+          npm run dev > /tmp/quantein.log 2>&1 &
+          curl --retry 20 --retry-delay 2 --retry-connrefused --fail http://127.0.0.1:3000/api/openapi.json -o /dev/null
+          node tests/browser.mjs
+      - run: POSTGRES_PASSWORD=ci-only docker compose config -q
+      - run: docker build --target science -t quantein-science:check .
+      - run: |
+          docker run --rm --network none --read-only --tmpfs /tmp:mode=1777 --cap-drop ALL \
+            --mount type=bind,source="$PWD/tests",target=/app/tests,readonly \
+            quantein-science:check python -m tests.docker_smoke

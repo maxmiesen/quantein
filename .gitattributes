@@ -1,0 +1,3 @@
+third_party/adaptiveflow/** -text
+server/data/** -text
+tests/data/** -text

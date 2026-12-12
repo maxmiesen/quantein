@@ -1,0 +1,304 @@
+{
+  "environment": {
+    "dependencies": {
+      "rdkit": "2026.9.3",
+      "meeko": "0.8.0",
+      "biopython": "1.86",
+      "posebusters": "0.6.5",
+      "scipy": "1.18.1",
+      "gemmi": "0.7.5",
+      "pandas": "3.1.2",
+      "pyarrow": "24.0.0",
+      "boto3": "1.44.23",
+      "ipython": "9.19.1",
+      "selfies": "2.2.0",
+      "func-timeout": "4.3.5"
+    },
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "machine": "arm64",
+    "os": "Darwin 27.2.0",
+    "logicalCPUs": 18,
+    "engineCPUs": 1,
+    "node": "v26.4.0",
+    "gnina_model": null
+  },
+  "redocking": {
+    "181L": {
+      "vina": {
+        "cpuSeconds": 4.074,
+        "peakMiB": 434.4,
+        "seconds": 3.856,
+        "engineSeconds": 3.4516,
+        "rmsd": 0.915,
+        "scores": [
+          -5.453,
+          -5.447,
+          -5.307,
+          -4.926
+        ],
+        "allPoseRMSD": [
+          0.915,
+          0.9208,
+          0.7891,
+          0.4964
+        ],
+        "topPoseGeometry": {
+          "bonds": 0,
+          "overlaps": 0,
+          "clashes": 0,
+          "nearest": 3.515
+        },
+        "pdbqtSHA256": "0b82fafc61967e00cefe60eb9e5279cfb136aa29d5aa92f1baf0b36e36701ef2",
+        "failedChecks": [],
+        "checks": 22,
+        "params": {
+          "protein": "181L",
+          "ligands": [
+            "benzene"
+          ],
+          "engines": [
+            "vina"
+          ],
+          "center": [
+            26.911,
+            6.126,
+            4.179
+          ],
+          "size": 12,
+          "modes": 4,
+          "seed": 41,
+          "effort": 2,
+          "prep": "meeko"
+        }
+      },
+      "afvs": {
+        "cpuSeconds": 4.138,
+        "peakMiB": 433.3,
+        "seconds": 3.957,
+        "engineSeconds": 3.6995,
+        "rmsd": 0.915,
+        "scores": [
+          -5.453,
+          -5.447,
+          -5.307,
+          -4.926
+        ],
+        "allPoseRMSD": [
+          0.915,
+          0.9208,
+          0.7891,
+          0.4964
+        ],
+        "topPoseGeometry": {
+          "bonds": 0,
+          "overlaps": 0,
+          "clashes": 0,
+          "nearest": 3.515
+        },
+        "pdbqtSHA256": "0b82fafc61967e00cefe60eb9e5279cfb136aa29d5aa92f1baf0b36e36701ef2",
+        "failedChecks": [],
+        "checks": 22,
+        "params": {
+          "protein": "181L",
+          "ligands": [
+            "benzene"
+          ],
+          "engines": [
+            "afvs"
+          ],
+          "center": [
+            26.911,
+            6.126,
+            4.179
+          ],
+          "size": 12,
+          "modes": 4,
+          "seed": 41,
+          "effort": 2,
+          "prep": "meeko"
+        }
+      }
+    },
+    "4W53": {
+      "vina": {
+        "cpuSeconds": 2.09,
+        "peakMiB": 435.2,
+        "seconds": 1.758,
+        "engineSeconds": 0.8414,
+        "rmsd": 0.4452,
+        "scores": [
+          -6.397,
+          -6.053,
+          -5.668
+        ],
+        "allPoseRMSD": [
+          0.4452,
+          1.5664,
+          2.7476
+        ],
+        "topPoseGeometry": {
+          "bonds": 0,
+          "overlaps": 0,
+          "clashes": 0,
+          "nearest": 3.381
+        },
+        "pdbqtSHA256": "8cc2e5a28bfc0928b44de52a15a1d20ccb45048264d1346401509eb85f906762",
+        "failedChecks": [],
+        "checks": 22,
+        "params": {
+          "protein": "4W53",
+          "ligands": [
+            "toluene"
+          ],
+          "engines": [
+            "vina"
+          ],
+          "center": [
+            -33.7,
+            6.2,
+            4.0
+          ],
+          "size": 12,
+          "modes": 4,
+          "seed": 41,
+          "effort": 2,
+          "prep": "babel"
+        }
+      },
+      "afvs": {
+        "cpuSeconds": 2.178,
+        "peakMiB": 435.8,
+        "seconds": 1.868,
+        "engineSeconds": 1.0551,
+        "rmsd": 0.4452,
+        "scores": [
+          -6.397,
+          -6.053,
+          -5.668
+        ],
+        "allPoseRMSD": [
+          0.4452,
+          1.5664,
+          2.7476
+        ],
+        "topPoseGeometry": {
+          "bonds": 0,
+          "overlaps": 0,
+          "clashes": 0,
+          "nearest": 3.381
+        },
+        "pdbqtSHA256": "8cc2e5a28bfc0928b44de52a15a1d20ccb45048264d1346401509eb85f906762",
+        "failedChecks": [],
+        "checks": 22,
+        "params": {
+          "protein": "4W53",
+          "ligands": [
+            "toluene"
+          ],
+          "engines": [
+            "afvs"
+          ],
+          "center": [
+            -33.7,
+            6.2,
+            4.0
+          ],
+          "size": 12,
+          "modes": 4,
+          "seed": 41,
+          "effort": 2,
+          "prep": "babel"
+        }
+      }
+    },
+    "3PTB": {
+      "vina": {
+        "cpuSeconds": 4.356,
+        "peakMiB": 454.8,
+        "seconds": 4.09,
+        "engineSeconds": 3.7188,
+        "rmsd": 0.3953,
+        "scores": [
+          -6.039,
+          -4.859
+        ],
+        "allPoseRMSD": [
+          0.3953,
+          3.8657
+        ],
+        "topPoseGeometry": {
+          "bonds": 0,
+          "overlaps": 0,
+          "clashes": 0,
+          "nearest": 2.868
+        },
+        "pdbqtSHA256": "9bbc1d8ec010106acccf3d4583b03e25b8970a72a4856c541504ac13327d92e7",
+        "failedChecks": [],
+        "checks": 22,
+        "params": {
+          "protein": "3PTB",
+          "ligands": [
+            "benzamidine"
+          ],
+          "engines": [
+            "vina"
+          ],
+          "center": [
+            -1.76,
+            14.46,
+            16.92
+          ],
+          "size": 12,
+          "modes": 4,
+          "seed": 41,
+          "effort": 2,
+          "prep": "meeko"
+        }
+      },
+      "afvs": {
+        "cpuSeconds": 4.467,
+        "peakMiB": 454.8,
+        "seconds": 4.226,
+        "engineSeconds": 3.997,
+        "rmsd": 0.3953,
+        "scores": [
+          -6.039,
+          -4.859
+        ],
+        "allPoseRMSD": [
+          0.3953,
+          3.8657
+        ],
+        "topPoseGeometry": {
+          "bonds": 0,
+          "overlaps": 0,
+          "clashes": 0,
+          "nearest": 2.868
+        },
+        "pdbqtSHA256": "9bbc1d8ec010106acccf3d4583b03e25b8970a72a4856c541504ac13327d92e7",
+        "failedChecks": [],
+        "checks": 22,
+        "params": {
+          "protein": "3PTB",
+          "ligands": [
+            "benzamidine"
+          ],
+          "engines": [
+            "afvs"
+          ],
+          "center": [
+            -1.76,
+            14.46,
+            16.92
+          ],
+          "size": 12,
+          "modes": 4,
+          "seed": 41,
+          "effort": 2,
+          "prep": "meeko"
+        }
+      }
+    }
+  }
+}

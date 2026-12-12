@@ -1,0 +1,22 @@
+{
+  "adaptiveflow": "../third_party/adaptiveflow/manifest.json",
+  "inputs": "../tests/fixtures.json",
+  "webina": {
+    "source": "https://github.com/durrantlab/webina",
+    "commit": "4230729e7dad197b4c77912dffe30c8bcdd492ba",
+    "checksums": "../scripts/webina.lock",
+    "engine": "AutoDock Vina 1.2.3",
+    "weights": null
+  },
+  "data": [
+    {"entries": ["181L","4W53","3PTB"], "source": "https://files.rcsb.org/download/{entry}.pdb", "license": "CC0 PDB archive", "modification": "Whitespace normalization"},
+    {"entries": ["benzene","toluene","benzamidine"], "source": "Locally generated ligand templates described in ADAPTIVEFLOW.md"},
+    {"entries": ["l99a.smi","labels.json"], "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145410/", "scope": "Independent SMILES and selected factual binder classifications from Table 4. Article and full database redistribution rights unverified."},
+    {"entries": ["Enamine REAL Space"], "retained": false, "required": false, "license": "Review exact release, processed data terms and attribution before use"}
+  ],
+  "models": [
+    {"name":"qwen3:4b-instruct","upstream":"https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507","license":"Apache-2.0 model card","source":"optional operator-provided Ollama","required":false,"weightsIncluded":false,"digest":null},
+    {"name":"GNINA CNN","required":false,"weightsIncluded":false,"license":"Unverified for deployment artifact","digest":null},
+    {"name":"AdaptiveFlow learned prioritization","required":false,"weightsIncluded":false,"license":"No pretrained checkpoint evaluated","digest":null}
+  ]
+}
